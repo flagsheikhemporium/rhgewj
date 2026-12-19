@@ -1,0 +1,315 @@
+{
+ "module": "@anywalletkit/protocol-swap2-usdt0",
+ "sources": {
+  "mesh-peer-tron-arbitrum": {
+   "type": "evm-call",
+   "target": {
+    "chainId": 42161,
+    "to": "0x77652d5aba086137b595875263fc200182919b92",
+    "signature": "peers(uint32)",
+    "args": [
+     30420
+    ],
+    "decode": "bytes32"
+   },
+   "value": "\"0x0000000000000000000000003a08f76772e200653bb55c2a92998daca62e0e97\"",
+   "meta": {
+    "call": "peers(uint32) [30420]",
+    "result": "0x0000000000000000000000003a08f76772e200653bb55c2a92998daca62e0e97"
+   },
+   "seenAt": "2026-12-22T13:59:51.258Z",
+   "changedAt": "2026-11-13T14:33:45.720Z"
+  },
+  "mesh-fee-bps-ethereum": {
+   "type": "evm-call",
+   "target": {
+    "chainId": 1,
+    "to": "0x1f748c76de468e9d11bd340fa9d5cbadf315dfb0",
+    "signature": "feeBps()",
+    "decode": "uint256"
+   },
+   "value": "\"3\"",
+   "meta": {
+    "call": "feeBps()",
+    "result": "3"
+   },
+   "seenAt": "2026-12-22T13:59:51.269Z",
+   "changedAt": "2026-11-13T14:33:45.725Z"
+  },
+  "mesh-peer-tron-ethereum": {
+   "type": "evm-call",
+   "target": {
+    "chainId": 1,
+    "to": "0x1f748c76de468e9d11bd340fa9d5cbadf315dfb0",
+    "signature": "peers(uint32)",
+    "args": [
+     30420
+    ],
+    "decode": "bytes32"
+   },
+   "value": "\"0x0000000000000000000000003a08f76772e200653bb55c2a92998daca62e0e97\"",
+   "meta": {
+    "call": "peers(uint32) [30420]",
+    "result": "0x0000000000000000000000003a08f76772e200653bb55c2a92998daca62e0e97"
+   },
+   "seenAt": "2026-12-22T13:59:51.257Z",
+   "changedAt": "2026-11-13T14:33:45.726Z"
+  },
+  "mesh-peer-ton-arbitrum": {
+   "type": "evm-call",
+   "target": {
+    "chainId": 42161,
+    "to": "0x77652d5aba086137b595875263fc200182919b92",
+    "signature": "peers(uint32)",
+    "args": [
+     30343
+    ],
+    "decode": "bytes32"
+   },
+   "value": "\"0x1ddf580052174ed1dd0d66c35bfdc1a5fcc69af4f4ae36154b13dcfc6c14a35f\"",
+   "meta": {
+    "call": "peers(uint32) [30343]",
+    "result": "0x1ddf580052174ed1dd0d66c35bfdc1a5fcc69af4f4ae36154b13dcfc6c14a35f"
+   },
+   "seenAt": "2026-12-22T13:59:51.265Z",
+   "changedAt": "2026-11-13T14:33:45.727Z"
+  },
+  "mesh-peer-ton-ethereum": {
+   "type": "evm-call",
+   "target": {
+    "chainId": 1,
+    "to": "0x1f748c76de468e9d11bd340fa9d5cbadf315dfb0",
+    "signature": "peers(uint32)",
+    "args": [
+     30343
+    ],
+    "decode": "bytes32"
+   },
+   "value": "\"0x1ddf580052174ed1dd0d66c35bfdc1a5fcc69af4f4ae36154b13dcfc6c14a35f\"",
+   "meta": {
+    "call": "peers(uint32) [30343]",
+    "result": "0x1ddf580052174ed1dd0d66c35bfdc1a5fcc69af4f4ae36154b13dcfc6c14a35f"
+   },
+   "seenAt": "2026-12-22T13:59:51.260Z",
+   "changedAt": "2026-11-13T14:33:45.727Z"
+  },
+  "mesh-oft-arbitrum": {
+   "type": "evm-code",
+   "target": {
+    "chainId": 42161,
+    "address": "0x77652d5aba086137b595875263fc200182919b92"
+   },
+   "value": "793fdcf72cd38e67",
+   "meta": {
+    "codeHash": "793fdcf72cd38e67",
+    "bytes": 16575
+   },
+   "seenAt": "2026-12-22T13:59:51.262Z",
+   "changedAt": "2026-11-13T14:33:45.728Z"
+  },
+  "mesh-oft-ethereum": {
+   "type": "evm-code",
+   "target": {
+    "chainId": 1,
+    "address": "0x1f748c76de468e9d11bd340fa9d5cbadf315dfb0"
+   },
+   "value": "bfcd6908e89cb415",
+   "meta": {
+    "codeHash": "bfcd6908e89cb415",
+    "bytes": 16575
+   },
+   "seenAt": "2026-12-22T13:59:51.264Z",
+   "changedAt": "2026-11-13T14:33:45.729Z"
+  },
+  "mesh-fee-bps-arbitrum": {
+   "type": "evm-call",
+   "target": {
+    "chainId": 42161,
+    "to": "0x77652d5aba086137b595875263fc200182919b92",
+    "signature": "feeBps()",
+    "decode": "uint256"
+   },
+   "value": "\"3\"",
+   "meta": {
+    "call": "feeBps()",
+    "result": "3"
+   },
+   "seenAt": "2026-12-22T13:59:51.362Z",
+   "changedAt": "2026-11-13T14:33:45.731Z"
+  },
+  "mesh-oft-celo": {
+   "type": "evm-code",
+   "target": {
+    "chainId": 42220,
+    "address": "0xf10e161027410128e63e75d0200fb6d34b2db243"
+   },
+   "value": "f2eae5351c0ed2e1",
+   "meta": {
+    "codeHash": "f2eae5351c0ed2e1",
+    "bytes": 16575
+   },
+   "seenAt": "2026-12-22T13:59:51.304Z",
+   "changedAt": "2026-11-13T14:33:45.809Z"
+  },
+  "mesh-peer-ton-celo": {
+   "type": "evm-call",
+   "target": {
+    "chainId": 42220,
+    "to": "0xf10e161027410128e63e75d0200fb6d34b2db243",
+    "signature": "peers(uint32)",
+    "args": [
+     30343
+    ],
+    "decode": "bytes32"
+   },
+   "value": "\"0x1ddf580052174ed1dd0d66c35bfdc1a5fcc69af4f4ae36154b13dcfc6c14a35f\"",
+   "meta": {
+    "call": "peers(uint32) [30343]",
+    "result": "0x1ddf580052174ed1dd0d66c35bfdc1a5fcc69af4f4ae36154b13dcfc6c14a35f"
+   },
+   "seenAt": "2026-12-22T13:59:51.313Z",
+   "changedAt": "2026-11-13T14:33:45.810Z"
+  },
+  "mesh-fee-bps-celo": {
+   "type": "evm-call",
+   "target": {
+    "chainId": 42220,
+    "to": "0xf10e161027410128e63e75d0200fb6d34b2db243",
+    "signature": "feeBps()",
+    "decode": "uint256"
+   },
+   "value": "\"3\"",
+   "meta": {
+    "call": "feeBps()",
+    "result": "3"
+   },
+   "seenAt": "2026-12-22T13:59:51.318Z",
+   "changedAt": "2026-11-13T14:33:45.813Z"
+  },
+  "mesh-oft-ton-code": {
+   "type": "ton-code",
+   "target": {
+    "address": "EQAd31gAUhdO0d0NZsNb_cGl_Maa9PSuNhVLE9z8bBSjX6Gq"
+   },
+   "value": "a20f24935874e4e4",
+   "meta": {
+    "codeHash": "a20f24935874e4e4",
+    "state": "active"
+   },
+   "seenAt": "2026-12-22T13:59:51.329Z",
+   "changedAt": "2026-11-13T14:33:45.825Z"
+  },
+  "mesh-peer-tron-celo": {
+   "type": "evm-call",
+   "target": {
+    "chainId": 42220,
+    "to": "0xf10e161027410128e63e75d0200fb6d34b2db243",
+    "signature": "peers(uint32)",
+    "args": [
+     30420
+    ],
+    "decode": "bytes32"
+   },
+   "value": "\"0x0000000000000000000000003a08f76772e200653bb55c2a92998daca62e0e97\"",
+   "meta": {
+    "call": "peers(uint32) [30420]",
+    "result": "0x0000000000000000000000003a08f76772e200653bb55c2a92998daca62e0e97"
+   },
+   "seenAt": "2026-12-22T13:59:51.312Z",
+   "changedAt": "2026-11-13T14:33:45.988Z"
+  },
+  "docs-deployments-native": {
+   "type": "http-json",
+   "target": {
+    "url": "https://docs.usdt0.to/api/deployments",
+    "path": "usdt0.native"
+   },
+   "value": "36911e305ed8652f340f31bb5aa6a8ede9c2ade730c1c26c9596742489053ec0",
+   "meta": {
+    "hash": "36911e305ed8652f",
+    "count": 25
+   },
+   "seenAt": "2026-12-22T13:59:52.151Z",
+   "changedAt": "2026-12-03T07:11:29.626Z"
+  },
+  "docs-deployments-legacy-mesh": {
+   "type": "http-json",
+   "target": {
+    "url": "https://docs.usdt0.to/api/deployments",
+    "path": "usdt0.legacyMesh"
+   },
+   "value": "e8a48e5c954ca1bd51393f5fc72513b70f746d971419f3dc464e9ee96f754219",
+   "meta": {
+    "hash": "e8a48e5c954ca1bd",
+    "count": 6
+   },
+   "seenAt": "2026-12-22T13:59:52.139Z",
+   "changedAt": "2026-11-13T14:33:46.091Z"
+  },
+  "docs-legacy-mesh": {
+   "type": "http-text",
+   "target": {
+    "url": "https://docs.usdt0.to/overview/the-legacy-mesh"
+   },
+   "value": "3e5e1b10a3cd2052a9fb6f7625719ef06e9275082f3902b289ecb51239618b3f",
+   "meta": {
+    "hash": "3e5e1b10a3cd2052",
+    "chars": 4513
+   },
+   "seenAt": "2026-12-22T13:59:52.279Z",
+   "changedAt": "2026-12-09T20:53:58.265Z"
+  },
+  "lz-scan-messages-tx": {
+   "type": "http-json",
+   "target": {
+    "url": "https://scan.layerzero-api.com/v1/openapi",
+    "path": "paths./messages/tx/{tx}"
+   },
+   "value": "3b285d327ea2747115ae385a5525ead8501bf66c8118e64e49f58946358a3e41",
+   "meta": {
+    "hash": "3b285d327ea27471"
+   },
+   "seenAt": "2026-12-22T13:59:51.935Z",
+   "changedAt": "2026-11-18T15:38:41.741Z"
+  },
+  "docs-developer": {
+   "type": "http-text",
+   "target": {
+    "url": "https://docs.usdt0.to/technical-documentation/developer"
+   },
+   "value": "c5735be52f83931af57908e53ede5261a542ef111a5d04599c1037f47e6aaee9",
+   "meta": {
+    "hash": "c5735be52f83931a",
+    "chars": 21358
+   },
+   "seenAt": "2026-12-22T13:59:52.288Z",
+   "changedAt": "2026-12-09T20:53:58.297Z"
+  },
+  "tonapi-jetton-transfer-action": {
+   "type": "http-json",
+   "target": {
+    "url": "https://tonapi.io/v2/openapi.json",
+    "path": "components.schemas.JettonTransferAction"
+   },
+   "value": "f2cca2bfdbf4fa09721c87e84d6df767de3070ce6feafbaa464ccd360ae71e86",
+   "meta": {
+    "hash": "f2cca2bfdbf4fa09"
+   },
+   "seenAt": "2026-12-22T13:59:52.519Z",
+   "changedAt": "2026-11-13T14:33:46.380Z"
+  },
+  "tonapi-events": {
+   "type": "http-json",
+   "target": {
+    "url": "https://tonapi.io/v2/openapi.json",
+    "path": "paths./v2/events/{event_id}"
+   },
+   "value": "3d0e3f092f6c4036bb44b856a489912cab66a6db05865e7b990a7c739066369b",
+   "meta": {
+    "hash": "3d0e3f092f6c4036"
+   },
+   "seenAt": "2026-12-22T13:59:51.977Z",
+   "changedAt": "2026-12-09T20:53:58.509Z"
+  }
+ }
+}

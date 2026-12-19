@@ -1,0 +1,56 @@
+{
+  "name": "@anywalletkit/backup-cloud",
+  "version": "0.2.6",
+  "description": "Cloud backups for React Native wallets on Any Wallet Kit: seed-vault backup files in the app's hidden iCloud Drive container, and a no-password option whose key lives in iCloud Keychain (end-to-end encrypted by Apple) while the file lives in iCloud Drive — neither alone opens it. One call to back up a keyring secret, one to list, check and restore; the fingerprint is compared before anything is written. An Expo config plugin adds the iCloud entitlements. Android (Google Drive appDataFolder, Block Store) is next.",
+  "license": "Apache-2.0",
+  "engines": { "node": ">=22" },
+  "homepage": "https://docs.anywallet.tech",
+  "bugs": { "url": "https://github.com/ultratestbro/anywalletkit/issues" },
+  "repository": { "type": "git", "url": "git+https://github.com/ultratestbro/anywalletkit.git", "directory": "packages/backup-cloud" },
+  "sideEffects": false,
+  "main": "./dist/index.js",
+  "module": "./dist/index.mjs",
+  "types": "./dist/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "import": "./dist/index.mjs",
+      "require": "./dist/index.js"
+    },
+    "./app.plugin.js": "./app.plugin.js",
+    "./package.json": "./package.json"
+  },
+  "files": [
+    "dist",
+    "ios/*.swift",
+    "ios/*.podspec",
+    "app.plugin.js",
+    "expo-module.config.json",
+    "README.md"
+  ],
+  "scripts": {
+    "build": "tsup",
+    "typecheck": "tsc --noEmit",
+    "test": "vitest run",
+    "lint": "eslint src"
+  },
+  "dependencies": {
+    "@anywalletkit/seed-vault": "workspace:*"
+  },
+  "peerDependencies": {
+    "expo-modules-core": "^58.0.0"
+  },
+  "devDependencies": {
+    "@types/node": "^22",
+    "vitest": "^5.1.0"
+  },
+  "keywords": [
+    "backup",
+    "icloud",
+    "icloud-keychain",
+    "react-native",
+    "expo",
+    "anywalletkit"
+  ],
+  "publishConfig": { "access": "public", "provenance": true }
+}

@@ -1,0 +1,758 @@
+{
+  "generatedAt": "2026-10-03T20:41:14.043Z",
+  "source": "Standard BIP-39 / BIP-32 / SLIP-10 derivation. Recorded once from independent reference implementations and pinned: a change here means users would get different addresses from the same seed.",
+  "message": "forgewallet parity vector v1",
+  "evmTx": {
+    "to": "0x000000000000000000000000000000000000dEaD",
+    "value": "1000000000000000",
+    "data": "0x",
+    "nonce": 7,
+    "gasLimit": "21000",
+    "maxFeePerGas": "30000000000",
+    "maxPriorityFeePerGas": "1000000000",
+    "chainId": 1,
+    "type": 2
+  },
+  "evmTypedData": {
+    "domain": {
+      "name": "Forge",
+      "version": "1",
+      "chainId": 1,
+      "verifyingContract": "0x000000000000000000000000000000000000dEaD"
+    },
+    "types": {
+      "Mail": [
+        {
+          "name": "to",
+          "type": "address"
+        },
+        {
+          "name": "amount",
+          "type": "uint256"
+        }
+      ]
+    },
+    "message": {
+      "to": "0x000000000000000000000000000000000000dEaD",
+      "amount": 42
+    }
+  },
+  "derivation": {
+    "evm": "BIP-44 m/44'/60'/0'/0/i, secp256k1",
+    "btc": "BIP-84 m/84'/0'/0'/0/i, P2WPKH",
+    "ton": "SLIP-10 m/44'/607'/i', ed25519, wallet v5r1",
+    "tron": "BIP-44 m/44'/195'/0'/0/i, secp256k1",
+    "solana": "SLIP-10 m/44'/501'/i'/0', ed25519",
+    "near": "SLIP-10 m/44'/397'/i', ed25519, implicit account",
+    "zcash": "BIP-44 m/44'/133'/0'/0/i, transparent t1"
+  },
+  "seeds": {
+    "bip39-abandon-12": "abandon abandon abandon abandon abandon abandon abandon abandon abandon abandon abandon about",
+    "hardhat-12": "test test test test test test test test test test test junk",
+    "bip39-abandon-24": "abandon abandon abandon abandon abandon abandon abandon abandon abandon abandon abandon abandon abandon abandon abandon abandon abandon abandon abandon abandon abandon abandon abandon art"
+  },
+  "vectors": {
+    "evm": {
+      "bip39-abandon-12": {
+        "accounts": [
+          {
+            "index": 0,
+            "path": "m/44'/60'/0'/0/0",
+            "address": "0x9858EfFD232B4033E47d90003D41EC34EcaEda94",
+            "publicKey": "0237b0bb7a8288d38ed49a524b5dc98cff3eb5ca824c9f9dc0dfdb3d9cd600f299",
+            "signMessage": "0x5ca78cf734d9056550edb20c21c434e3311043f04002128383d840f994e9efec6d7896a73c9de3ceeb61d997eea199285caf114f9454670ff89e73d03d1123db1b",
+            "signTransaction": "0x02f8720107843b9aca008506fc23ac0082520894000000000000000000000000000000000000dead87038d7ea4c6800080c080a019b076f96801bed5ec2a5babfb4229ce433e66a3e19ffb7d43abc641fd0ac81ba021eb9bf221bd8e87177dcaf86a43b9b6aa82efdca75f2b13213f874ced70b35e",
+            "signTypedData": "0xcc482dc23f1a1f520db8b5c861a0d1e5130444d50696fda854b1dc8732b5580375995749b54938ab176c9c2b4fa4fc947152d4164aa65f1558bc1fc268789a011c"
+          },
+          {
+            "index": 1,
+            "path": "m/44'/60'/0'/0/1",
+            "address": "0x6Fac4D18c912343BF86fa7049364Dd4E424Ab9C0",
+            "publicKey": "039fd0991d0222b4e1339c1a1a5b5f6d9f6a96672a3247b638ee6156d9ea877a2f",
+            "signMessage": "0x6d1e8c78357c6fea8622690508c661da4381a09e6cb79927766dd966834ebc0912af99d15f92c61113ededa89b22a9cadb0e288bb0f15462c4946562fc8e5c731c",
+            "signTransaction": "0x02f8720107843b9aca008506fc23ac0082520894000000000000000000000000000000000000dead87038d7ea4c6800080c080a01a516859b515d2d9b38c5a04c52f81a0530b98f94a6e46a9ff059870b13a6815a079bb4833e0072e429ef90e383701f76c7946ab4e7ac35c8631013c82e575c379",
+            "signTypedData": "0x71318a90d48085f93ee48e58c75a150e7d21829019bfc12fc6c6db61abb1f30d3fc0f49678db2f65045204b2e32534c756659f1709c25f11fba18617e86a00191b"
+          }
+        ]
+      },
+      "hardhat-12": {
+        "accounts": [
+          {
+            "index": 0,
+            "path": "m/44'/60'/0'/0/0",
+            "address": "0xf39Fd6e51aad88F6F4ce6aB8827279cffFb92266",
+            "publicKey": "038318535b54105d4a7aae60c08fc45f9687181b4fdfc625bd1a753fa7397fed75",
+            "signMessage": "0xee3b87fdcd0ceca6029fca2140977cac8919b44b51de51ebb1ac6dff4c3fbf472b32d2a9b754986f722b4b6803448415502a3e87ed58efab68d1f608ef8195101b",
+            "signTransaction": "0x02f8720107843b9aca008506fc23ac0082520894000000000000000000000000000000000000dead87038d7ea4c6800080c001a02edfd1c7a81685c3191e87c851d46b555424db59ab4c8a0fdb555e333f4e95f4a00334a10d6eb2fb75da395baff1f301e45fc65e9a7b3ceb79489ed1cf6e237b88",
+            "signTypedData": "0x8054bfe3bc0e70c095ced6e98275dd5089419d90036c46a073297fa4d2e7574652d54221b186d2433c62c943e7c588926ac3b1c2a52521ad3a31a36ad100a7ca1c"
+          },
+          {
+            "index": 1,
+            "path": "m/44'/60'/0'/0/1",
+            "address": "0x70997970C51812dc3A010C7d01b50e0d17dc79C8",
+            "publicKey": "02ba5734d8f7091719471e7f7ed6b9df170dc70cc661ca05e688601ad984f068b0",
+            "signMessage": "0x38f167d71e5ac9cffc057f55d9b8286ef6853b9c39a9942d579f7afc962a09092b7b743ba4ff48ef9a13bf8acbdabd91109c23d42df33ffe555b2369ffd9e60f1b",
+            "signTransaction": "0x02f8720107843b9aca008506fc23ac0082520894000000000000000000000000000000000000dead87038d7ea4c6800080c001a099c79691c829e116d2462d8fac954d380b6a03e7bbc2e83cbcb8f47c7d014ec6a02b178ce8db6e3ce62a35d6c8701853f035aef10460ed7ce315e4c26d01f455bb",
+            "signTypedData": "0x44507007714496dfc6d1c2588d8f0d1ae02fb17e59d7fa6471cdae735633b9b025270fb5a130de42d8a4b69e83adbbab5104d8887470a87cca6add27277233641c"
+          }
+        ]
+      },
+      "bip39-abandon-24": {
+        "accounts": [
+          {
+            "index": 0,
+            "path": "m/44'/60'/0'/0/0",
+            "address": "0xF278cF59F82eDcf871d630F28EcC8056f25C1cdb",
+            "publicKey": "02dc286c821c7490afbe20a79d13123b9f41f3d7ef21e4a9caacd22f5983b28eca",
+            "signMessage": "0x82999c4ef887152381b0ac846cad7aba0f335b0f909ca4932cccb4d2f8c953b556b9ec4e99218796bdff44d5f79e334dea673d1b448e49ca2fa5112ddbfb04541c",
+            "signTransaction": "0x02f8720107843b9aca008506fc23ac0082520894000000000000000000000000000000000000dead87038d7ea4c6800080c001a03ca4303dea8036caac3d117a6465e8d195415df0192793ba84c1670044e8de10a07d8db5d4bc80e0cca9315bdf676788a23f48d87cdb61b463126fd08ae3ec62be",
+            "signTypedData": "0xf30094178ee9feef6717af19feced4cd668630ea47d081d94e6b059a37d0ff0968ef34a9a66509a7b149578a00a33c2164117d511e024aa474979f359c7215e81c"
+          },
+          {
+            "index": 1,
+            "path": "m/44'/60'/0'/0/1",
+            "address": "0xf785bD075874b8423D3583728a981399f31e95aA",
+            "publicKey": "03efd4cb0d8102293499b4f79d73d8343faa44d0e3fc14537872b437c8ec527a0c",
+            "signMessage": "0x2ed31ce668a8d59f93bcff0a93ed25e37756cd7486dd395ebf4e31d0aea6f8a23bcb11e89a458888a0b3b7e5277bf69b2b11044ce0a83e839604e2a11e581bc71c",
+            "signTransaction": "0x02f8720107843b9aca008506fc23ac0082520894000000000000000000000000000000000000dead87038d7ea4c6800080c001a015d33aafa7acda8eb47b0a18fbdc1be0c57489c8e3dd0e1c997a2087c1dce154a04ef39e443007980c52acc79329b2fdb8b3363b36c704bd38fdad252655cda57e",
+            "signTypedData": "0x3ce042080e8ccd0eb3967567c19be3464c8dee261dffb4522a097add134678fd27e1d358bce620b30b831cef6b34f985c7e8c2847855982fc2cd878e0edcffe91c"
+          }
+        ]
+      }
+    },
+    "btc": {
+      "bip39-abandon-12": {
+        "accounts": [
+          {
+            "index": 0,
+            "path": "m/84'/0'/0'/0/0",
+            "address": "bc1qcr8te4kr609gcawutmrza0j4xv80jy8z306fyu",
+            "publicKey": "0330d54fd0dd420a6e5f8d3624f5f3482cae350f79d5f0753bf5beef9c2d91af3c",
+            "signMessage": "J68rIiJzt9k3l7iZR+wH/IrNweMuYOdakJ+sGN9Bz3SpOc8/3nCIO8kGCDqXxd/C9hHvcfe4XU1iuEjvSSNRlvY="
+          },
+          {
+            "index": 1,
+            "path": "m/84'/0'/0'/0/1",
+            "address": "bc1qnjg0jd8228aq7egyzacy8cys3knf9xvrerkf9g",
+            "publicKey": "03e775fd51f0dfb8cd865d9ff1cca2a158cf651fe997fdc9fee9c1d3b5e995ea77",
+            "signMessage": "J/g48olfbRIh0/tH1vDYmucax1q1DGt4OKukNh4MywpaMslTu5L1D3QncRndvG6yxVJz23jDXGY4rDVmV2RURys="
+          }
+        ]
+      },
+      "hardhat-12": {
+        "accounts": [
+          {
+            "index": 0,
+            "path": "m/84'/0'/0'/0/0",
+            "address": "bc1q4qw42stdzjqs59xvlrlxr8526e3nunw7mp73te",
+            "publicKey": "03fc2a760d930aa1459b35185f45784f4b42050311b232ed490f05db13f448e154",
+            "signMessage": "J6w7oQ6dwkGM5dZcIviDYPTj2DFNs8Q3t/2FJGwD84ynZdhJOxa/0SU9YHtd4lM5YFWqROQV7AuA2hcezJRmhmw="
+          },
+          {
+            "index": 1,
+            "path": "m/84'/0'/0'/0/1",
+            "address": "bc1qp533522veg9uyhpx3sva9vqrnfzmt262n4lsuq",
+            "publicKey": "0240c206b458db812db788af3b34f45dabb3824c58ce19cd1ff991fe1f2bceb976",
+            "signMessage": "JxBi0EKGXSbEfaOAaSPHxZhtMqSmlw6irS23OhA3RICxR2gq7VlQ+Dr1Oln/I2+5DnaqeIswBgPr5D5uCz5hppo="
+          }
+        ]
+      },
+      "bip39-abandon-24": {
+        "accounts": [
+          {
+            "index": 0,
+            "path": "m/84'/0'/0'/0/0",
+            "address": "bc1qzmtrqsfuaf6l6kkcsseumq26ukaphfj9skkug6",
+            "publicKey": "03c5db199831f23a3a1575518c8e9e948bfd495481aac442dec64b447ee76bd6fa",
+            "signMessage": "J7PD6/YZNNwUdS8zqgNQQbrHbqysEGRNZx4q54Rrd021awh75WGQyC+R2tJEZitGlzuDardXBvZKPHRrw3UtRiU="
+          },
+          {
+            "index": 1,
+            "path": "m/84'/0'/0'/0/1",
+            "address": "bc1qyn0ml52dy0udru3nafudt6af7x2kv7ngysfk0k",
+            "publicKey": "036e77119c26d0f05ee01a0a80bb56bda05bc7a047b4368f66ebb4e53d2c19437a",
+            "signMessage": "KBk6zOeolnqHEJQQf1iAVXrY8cSfdpeD0N/Fm0wRYfIidYg4Po8UOfCRkEnSpQc0iQeIx+JMr7lQPJDXgdVuVq0="
+          }
+        ]
+      }
+    },
+    "ton": {
+      "bip39-abandon-12": {
+        "accounts": [
+          {
+            "index": 0,
+            "path": "m/44'/607'/0'",
+            "address": "UQBHyu-oZVDHRYQ1-rKlGqpHy5yAqanPBirEQNMNOmfHLtaT",
+            "publicKey": "7952e94118f34607c75e23258dd9220d66ccac5a3ee074125c25068e8107bfbf",
+            "signMessage": "4cf3d32f906a29080395a0afbf0c34ed47f12480899260bb83a5dd650b17509a45ecc51bbae6afdcf4040de401637ca6b249223f93a4738c975e6221e8a5f105"
+          },
+          {
+            "index": 1,
+            "path": "m/44'/607'/1'",
+            "address": "UQAockb65N9NqreZHrYfhipG94Q_gZYTBkV0mvaopLEEzOgi",
+            "publicKey": "1d87da6f9190dddea5650e9156ff32ca359e61fb473642f0c76b7b79514f0d4d",
+            "signMessage": "475965666aea6e77f4fcda4c8359887796d084abe52d194ea51b2a52a68acbc65fd066a356af512b4929d04cf2f740d43797b63b69f9d3f76953a005efa58e0c"
+          }
+        ]
+      },
+      "hardhat-12": {
+        "accounts": [
+          {
+            "index": 0,
+            "path": "m/44'/607'/0'",
+            "address": "UQDHMWKzTPGWZyEK8xgNb8-4jfFnjLu-cx84ZCU0zGlR5N8r",
+            "publicKey": "c7ead976255c7200c7a161675cc41caa71d08e6211f9e110cc699f65507b9358",
+            "signMessage": "888d782ee6cd05b572badae48b8eaafe61a11d306dd36267851bd94c4605c259507320add4d416a0c3ff05e79de20e498fe55f8f59a9fa8e3b77752ff359fb0a"
+          },
+          {
+            "index": 1,
+            "path": "m/44'/607'/1'",
+            "address": "UQDFO4hhhXju5mUZgkpSBa3PoeWp9QEK7tVuwEwvP2WfUibn",
+            "publicKey": "7dc19e075441458842ea21bfcfadb4092a8700deaf51c093155b977a29113517",
+            "signMessage": "4bdf8c087d77f4ad4d3bb1d3f73adb3ba52ce0d53740ee54da6b342031dc4b652762263b7b3e940f0156e1dd9f72271d1063efdb7d1e7d3058d8957064c78605"
+          }
+        ]
+      },
+      "bip39-abandon-24": {
+        "accounts": [
+          {
+            "index": 0,
+            "path": "m/44'/607'/0'",
+            "address": "UQC020bHeiUqqyw8BB4EttblmRidKkT_hnINJ-8rZCP0L1Dw",
+            "publicKey": "c6d2c947e552974c9f739fd7a02652519b8eef8cb9eef7867ac2e8f85777f244",
+            "signMessage": "73350d5c0565338105b2fa055ff2157dc51b08570cef0afd3719a65eac554ff95eeb8ae5b2c5614fc6b8e8e9515a4d11c43dae9069b38e1db6e074da3911ca0e"
+          },
+          {
+            "index": 1,
+            "path": "m/44'/607'/1'",
+            "address": "UQBF5e73EENxa7aUNeAU4owyNxyIH7ssJR9z-8qwisaXwJks",
+            "publicKey": "ee05097e317756c05030181035a4e9feca2a6eea2b9eb7d08e6f9fb9d4f005eb",
+            "signMessage": "c930d073703ecc9dd4961c63457ffbd356cbe8a229c73f9a75057666b3d6ddda00e5f588a4294d7958f089d15b68fa7c5da7f1381cb8e9860105d46528259c00"
+          }
+        ]
+      }
+    },
+    "tron": {
+      "bip39-abandon-12": {
+        "accounts": [
+          {
+            "index": 0,
+            "path": "m/44'/195'/0'/0/0",
+            "address": "TUEZSdKsoDHQMeZwihtdoBiN46zxhGWYdH",
+            "publicKey": "03ff21f8e64d3a3c0198edfbb7afdc79be959432e92e2f8a1984bb436a414b8edc",
+            "signMessage": "0xa00660d193e8754656fc2452c38c391f6a61ee0d8be86848672f1f27e99eca6f192b4fad6bb114df02340a576582c679d028e4bc039a684c1258ccc201de6cad1c"
+          },
+          {
+            "index": 1,
+            "path": "m/44'/195'/0'/0/1",
+            "address": "TSeJkUh4Qv67VNFwY8LaAxERygNdy6NQZK",
+            "publicKey": "0209b9854ad6e016c5d72aee08f763821bd5e32489c12bcc078a935a14f29dbed6",
+            "signMessage": "0x96e142797e7e177097eb8a81f43449c725365548b71496af469b8daddabfe420575e92bb3350c670d9154a9bc293a0678515fa36a121e97d29828086f0b121d01c"
+          }
+        ]
+      },
+      "hardhat-12": {
+        "accounts": [
+          {
+            "index": 0,
+            "path": "m/44'/195'/0'/0/0",
+            "address": "TWer2Ygk5TEheHp3TPuYeqxmB6SsGZmaL6",
+            "publicKey": "030738c1aa72b07ff1a894198374a34c760913db0e6a5679d48477873b8f1fa865",
+            "signMessage": "0x43d8e1f16b0e110a5dbd8cf84409c0828d8af3aa0380c40ac6426183b6faae884c38d427eb08743e87a171c22df517c7b3ec1eb84137608f1cf3d35dd25d52c41c"
+          },
+          {
+            "index": 1,
+            "path": "m/44'/195'/0'/0/1",
+            "address": "TPjjvMwjPoDC32V2dGDYTkLH4E5LAtBZ6C",
+            "publicKey": "02c535cb0bdd16fa25620fd200879166cafbf31c269880fc033879ad2b280e8742",
+            "signMessage": "0x5a482f1b75472b41772f3d94d888ab60fce9ca999b37cf67e2358b0fe256eca272f31faa8de3fa92eb5960c0b8545d4cc1e221ca600ee0f0ff2068ddec6663bf1c"
+          }
+        ]
+      },
+      "bip39-abandon-24": {
+        "accounts": [
+          {
+            "index": 0,
+            "path": "m/44'/195'/0'/0/0",
+            "address": "TEfhiqsW1SdN44DeHrAWVmbyr8ZbvChrtS",
+            "publicKey": "026de71b829451772b77b4c6de3bdf67eaf22794bccfb73dc64fb35ff0af32ed2c",
+            "signMessage": "0x28eb1a52b0bc13fa5ce484a8b94163839b8857516f7b08988f143f766e2a0f3c3c15028d229acc882233c06bdd769bb84866afd50522a6d45f04573a4fb7a6b61c"
+          },
+          {
+            "index": 1,
+            "path": "m/44'/195'/0'/0/1",
+            "address": "TBNqMYHXhL8hH3Ruj2VtXimvpEtNTzWi28",
+            "publicKey": "035331b830149f4dc30da1e76b389901e6970398f40252b9b79298a2a90106ceef",
+            "signMessage": "0x2ff92ff7aea2a818d5fbb60abc672068f36c146bb553eab206b37462270ff76735fad31db037c1babad493a29b22653390f63a71d0b6b61cf126f1c0aa55b1751b"
+          }
+        ]
+      }
+    },
+    "solana": {
+      "bip39-abandon-12": {
+        "accounts": [
+          {
+            "index": 0,
+            "path": "m/44'/501'/0'/0'",
+            "address": "HAgk14JpMQLgt6rVgv7cBQFJWFto5Dqxi472uT3DKpqk",
+            "publicKey": "f036276246a75b9de3349ed42b15e232f6518fc20f5fcd4f1d64e81f9bd258f7",
+            "signMessage": "14366d4bdd1d0efe9743b58aabb3bde6756a30f27d45e19337d9585e8b8cbfe1224b71801d5441a46964287f6053d557d09f0630a7560a4768502aaccb723b03"
+          },
+          {
+            "index": 1,
+            "path": "m/44'/501'/1'/0'",
+            "address": "Hh8QwFUA6MtVu1qAoq12ucvFHNwCcVTV7hpWjeY1Hztb",
+            "publicKey": "f8029acf5cbcbdd5ac46ec147f3b78a3df6e5022ef0411db2bab650d329a4cd4",
+            "signMessage": "c1ac5f222c1a7f091f58499a016e3c9820ce7e6bb397dab5d7b0d75de9d7d5e2bedac4f7a0418903a7cf49cd31ba03e9540ab40d9057d95b31e8476fb31d0300"
+          }
+        ]
+      },
+      "hardhat-12": {
+        "accounts": [
+          {
+            "index": 0,
+            "path": "m/44'/501'/0'/0'",
+            "address": "oeYf6KAJkLYhBuR8CiGc6L4D4Xtfepr85fuDgA9kq96",
+            "publicKey": "0bf32b9f0db09672038fea36139b18f98a5f0149ef4ce0332e44b9a77e83c22d",
+            "signMessage": "055ac494d6ce2ebfdd319a623e9b1e8337bcef29a434c9b8c5db2eef3d2820c4e2a6562389e89d48b3d70d5284147da9dad42149c665191f552f7af7b6e0330b"
+          },
+          {
+            "index": 1,
+            "path": "m/44'/501'/1'/0'",
+            "address": "AqynRZwvVqUPRwRJXvm6odUb3t93fDjnWe3p6BeuUFxD",
+            "publicKey": "9245441f4a752ea6328c6d8d2d2afcb36d131db998a47ca04d6d5d8587d0b012",
+            "signMessage": "b8c444235c9fe0d7cd9a7dae82f9fd03fed424b2bdace53d54cf0751d3b486a075550a65265d80d6675980cad6797292289420c92378f1b93b07e5df0f4bcc07"
+          }
+        ]
+      },
+      "bip39-abandon-24": {
+        "accounts": [
+          {
+            "index": 0,
+            "path": "m/44'/501'/0'/0'",
+            "address": "3Cy3YNTFywCmxoxt8n7UH6hg6dLo5uACowX3CFceaSnx",
+            "publicKey": "20c821b6510834ae1c47084c6f61fd97864d5f12d731f95f4b06fe477b1efb45",
+            "signMessage": "77a0880fa1f745432775094fed381d23521bb8679cedac3ef891911d730a2cbd990fe249001c849ac9442a3255ee153d962564967f80475f386d103a37dae800"
+          },
+          {
+            "index": 1,
+            "path": "m/44'/501'/1'/0'",
+            "address": "5frqxtii9LeGq2bz3dSNokvZcEooF483MzeU24JrhcTA",
+            "publicKey": "45632d6e888681237618e0716779104dbf83cd4c26b4695604e05db7aef43609",
+            "signMessage": "6ce41d434ecd97aeb573a30ca30c48b1b197ae0ff54ccedc646ada1b6ba76485e0b21fcbb2c11957c52fdbd6125e8372fd53a2d7a7cbb58099730f27ebc53c0e"
+          }
+        ]
+      }
+    },
+    "near": {
+      "bip39-abandon-12": {
+        "accounts": [
+          {
+            "index": 0,
+            "path": "m/44'/397'/0'",
+            "address": "5510e2b44cae6eb807e3e0e45d579dda058c274abcba15e5cb84636f5d1ee412",
+            "publicKey": "5510e2b44cae6eb807e3e0e45d579dda058c274abcba15e5cb84636f5d1ee412",
+            "signMessage": "ed25519:4yoWm3Gp8it5HgVkcGEM6BTpUeHRSoGRuEZMQACiuXG2mtLYPaqTpxyd4tpL5S99JG5zG8XbXLVkCVwdaoSvnSeq"
+          },
+          {
+            "index": 1,
+            "path": "m/44'/397'/1'",
+            "address": "3b93b03253b9715213ec314eb50ecc99d25602ccb5b059f91f51d24710d54326",
+            "publicKey": "3b93b03253b9715213ec314eb50ecc99d25602ccb5b059f91f51d24710d54326",
+            "signMessage": "ed25519:66sW75YqrGKY3eub2ghCUvctRJ4Hpm7uVgZ3jKy1RSeAFL8Pm98D6u1QtjFmMbY4HUWKz7HNkXuv5ART9rre7qF2"
+          }
+        ]
+      },
+      "hardhat-12": {
+        "accounts": [
+          {
+            "index": 0,
+            "path": "m/44'/397'/0'",
+            "address": "82b08c7cedd90d57506d15f600a268adfb5b4122fd9380b2f7714f7291d86133",
+            "publicKey": "82b08c7cedd90d57506d15f600a268adfb5b4122fd9380b2f7714f7291d86133",
+            "signMessage": "ed25519:4P6uDYFLi1BccQACMSZJkVVvZEZ6DXino36qNzDYphwFKZnukus3TuL4xbKtnNn2VahCwziKM1bRtGD3K5e4vze6"
+          },
+          {
+            "index": 1,
+            "path": "m/44'/397'/1'",
+            "address": "9c4e7585cc9c899adc43c6646c4e9aa79adf94c9e7a5e169932f8b849c52a7fb",
+            "publicKey": "9c4e7585cc9c899adc43c6646c4e9aa79adf94c9e7a5e169932f8b849c52a7fb",
+            "signMessage": "ed25519:4NxhPGqk5GrYFGXcW1MzB7i3FfTz12467pC8n3zTXmBHhPY3gTTi4xbJdRVRWkrLjjnbLAbvJHUY1s48fNaMYErV"
+          }
+        ]
+      },
+      "bip39-abandon-24": {
+        "accounts": [
+          {
+            "index": 0,
+            "path": "m/44'/397'/0'",
+            "address": "5cd11aa446d8db56ace1bd3781673e351af6481b86c4660a8acd424973f9827b",
+            "publicKey": "5cd11aa446d8db56ace1bd3781673e351af6481b86c4660a8acd424973f9827b",
+            "signMessage": "ed25519:2iHDC4KuFfzboAxzvaYjx6b3zc9qRS8CZ5t32AgdvidQvhBWekPXz5tjEAZ4RX4mnGzcfDwuQ3wngKxhtEBKRsmm"
+          },
+          {
+            "index": 1,
+            "path": "m/44'/397'/1'",
+            "address": "a0c3dfd547d0f96cd0bdd6d682c164014dd7a60e9eb3ac7a3342d36f641bdc9d",
+            "publicKey": "a0c3dfd547d0f96cd0bdd6d682c164014dd7a60e9eb3ac7a3342d36f641bdc9d",
+            "signMessage": "ed25519:4x7QtNF3WF3NFAKUQuaiZ4rzvcMBu97XdxDUZdkGLW8RkTqKN4MJSkEnGJShWhYiAVZQn463RNXyYYttc77wTUqt"
+          }
+        ]
+      }
+    },
+    "zcash": {
+      "bip39-abandon-12": {
+        "accounts": [
+          {
+            "index": 0,
+            "path": "m/44'/133'/0'/0/0",
+            "address": "t1XVXWCvpMgBvUaed4XDqWtgQgJSu1Ghz7F",
+            "publicKey": "03db98d8f87716269ed31879aef19bdadbc869a9ea67729e36332d023b916cbcc9",
+            "signMessage": "H1UVrnckE2al1pXjQn3S5E0cXCKzbCC0bYHXXDxAV4JraMLmEC+I6BpZ4U2/TqJIQJL3EcF5IsEfJpn9Kbtcudw="
+          },
+          {
+            "index": 1,
+            "path": "m/44'/133'/0'/0/1",
+            "address": "t1aQ2b1XszNVo15BguYLbQGqETBL9QZA8Jq",
+            "publicKey": "03a68f202ac4e530cdaf1ff3d508cd55c8866049234f9f1b325338ddeb47d78f9c",
+            "signMessage": "IL6J8XpQcVsJ9WGX6KJzU5wm3rBMIk5Bn/rTS8q0t+THe9TZffkcM+tSadhHlQT9gpSwGzSqeqJrQy3yaWXteS8="
+          },
+          {
+            "index": 2,
+            "path": "m/44'/133'/0'/0/2",
+            "address": "t1gLHX58QpcZr2SfaMhc5XbxabE455KZhoA",
+            "publicKey": "02eb7f1f1d5b6ac8a9470976c5d82f34350efb119783278de4f4117c33948177d1",
+            "signMessage": "ID4PHblaSDdcJ0WReSmLEgUHAk2gcfOAw+QAl4gOrzcLFCOu1G98uG+qGQlu6EimNZU0T7ZOr8bxFNpezjKjMuw="
+          },
+          {
+            "index": 3,
+            "path": "m/44'/133'/0'/0/3",
+            "address": "t1M4FWL2VYmWy5qEuPUHrhEEcxsdkZ79xYn",
+            "publicKey": "03629cc2c4a908bc63fb3960d4e186e09efaa02e0fff6bf896097e4b67981e644e",
+            "signMessage": "H18l6wLsRWkJjwOw+ziOih6Euc4LHBE5YnmPImoQvTyQMfHgfJpxNfzUilFsc2HQB2Dd2zW7ScZSTmx4KqPx+14="
+          },
+          {
+            "index": 4,
+            "path": "m/44'/133'/0'/0/4",
+            "address": "t1QAU8388aa3G9DXnbGSverQoEoz3WeGEiy",
+            "publicKey": "032860f80fa21bdc3d5bc73eca58eb0bb958017d031edb54c50599fa4df5e48bae",
+            "signMessage": "H8pbrCgzuUObGdbPHUmpjOFOWxLGXDXOxZ6QYDpyRkiVZIwyA0UbvS7KdBzUxYNCZ0hmrHBkW2i4CKxpwe5VkeQ="
+          }
+        ]
+      },
+      "hardhat-12": {
+        "accounts": [
+          {
+            "index": 0,
+            "path": "m/44'/133'/0'/0/0",
+            "address": "t1UxWM2wcKHaLeLo7rN6ivUp4CtsdqSwQh8",
+            "publicKey": "022e6151884ce09bcb6b29b93663c3ba39332cd5c94928a2f05ac10c2ee7f8d303",
+            "signMessage": "H/BFzFylAidIC3IT4FVFtedpByxtzfRyNt3ED9ufmCzoOsmYInMGrVWgz1UVoyQaeGTF4uTBcss6EsR8HK7ix50="
+          },
+          {
+            "index": 1,
+            "path": "m/44'/133'/0'/0/1",
+            "address": "t1PEKErZgWHQVA2y8CYCD2LxXSEJwGaDNsi",
+            "publicKey": "03339f5a43ca1743b69424242df95fed2164af9cb56ced5fba0f1875d3fbff2330",
+            "signMessage": "H2xTrQRLJ5YpVCqau+fHTuMI7k0dF7cWjqXyzXy3xau+ViXPp77vlc/euSl5Mhd1L0NHqc+p5X/20gMlIX96V1o="
+          },
+          {
+            "index": 2,
+            "path": "m/44'/133'/0'/0/2",
+            "address": "t1e7i8LAkvStM7SKbEZhj4TPnVj1rZ4uLBg",
+            "publicKey": "03c67464cae1d5aaf544b25d68311591219167ba631cbb0a8f9923bcce92464f59",
+            "signMessage": "IK55+G0mopRw3+SL/Ydmx4PxjhRcVvdiHZOs06HD4lolYnXNKNYRbGOr2nOOaDayaMP1vtvSZqwnfCaOyqrKsDI="
+          },
+          {
+            "index": 3,
+            "path": "m/44'/133'/0'/0/3",
+            "address": "t1fk4qa5pFeQyGDNWyCCAmqzJ743VyPhQFz",
+            "publicKey": "03927d9c52e5fc3866a435fb7dafdbafb1cc539d20befcde124f7a448c5c68b03f",
+            "signMessage": "INy7Cz709aBbRWEvWyGjERftUhC4z2V+bTLxPsx+qdkdU3VYkg2tkmrBwfLdchgCimQCOUKPQUypJ+bmY4pZzYY="
+          },
+          {
+            "index": 4,
+            "path": "m/44'/133'/0'/0/4",
+            "address": "t1bUQQ2vyE4ye7kTCZF2Y5dkAnrWxo3gxPF",
+            "publicKey": "02a82502604bf391fe7b1971d4e4b63a6bc6674af746a2b3c631444bb9db3128e9",
+            "signMessage": "IJ1K6JSlNb+rzltr3VGOtOHAcWGGLQt8KcdkeABgw49ofNBVCKvQS5Ugpkcnh3pwtCXRFFBEWIKwyyZLG57yKRg="
+          }
+        ]
+      },
+      "bip39-abandon-24": {
+        "accounts": [
+          {
+            "index": 0,
+            "path": "m/44'/133'/0'/0/0",
+            "address": "t1dUDJ62ANtmebE8drFg7g2MWYwXHQ6Xu3F",
+            "publicKey": "02210c61f823441f608327080bbbe75a1bcb197279016a0567deb51e348d415378",
+            "signMessage": "IEJtCQ4NPQYcwn+TaOkCKJ/lmyF0De8pnpP1P6oTHq9xHISl+9CYWPwvWg2mjCLrgeuIWolF5ySnw+9Io174p4o="
+          },
+          {
+            "index": 1,
+            "path": "m/44'/133'/0'/0/1",
+            "address": "t1QArW6GKrvHngPMPn9cjAk2A9rjKenbhmc",
+            "publicKey": "0254acb3741a23bae1ad025bec6a6357953117453cf0d97e406f67d9231de77ba7",
+            "signMessage": "H/kMCOcgiOB4xNQUZwjMVSPXguIKzIiXmW3o+QrJg3sodbXeY5gNmYPKRO+hEpcR07LAEWIoend4G1ha+ZKmx18="
+          },
+          {
+            "index": 2,
+            "path": "m/44'/133'/0'/0/2",
+            "address": "t1eD9JjoWnwMppWvgVbV2xZ9UhNNScPjh4C",
+            "publicKey": "035acb1744b37dbd665b1afc7fb061087d3327aa5c1570b76de8bc5f3b2eb17999",
+            "signMessage": "H+YqjDgShP9NuIAEyYrL/K7MUaQWuWKkY6Y8OnDP1vllTomf8cYLz7pdj6xXaoA+xZbeLg9WVX+Bm5l5Kg7X/TQ="
+          },
+          {
+            "index": 3,
+            "path": "m/44'/133'/0'/0/3",
+            "address": "t1NPeWksS1wHCD49e4RSjteeGx6zCq2hF2n",
+            "publicKey": "03e520cef7a15658bfc2bb631e48b2c6a8182e091e5390cc73ff3c6377e422382f",
+            "signMessage": "ILJcp2ooe3hxnZUSyr8iLhn2eIbshathjU2hpakH8X9GAUItIoZ+SkpCS+lsnyN1mfDzbUv7soVPaJDzrGUy66o="
+          },
+          {
+            "index": 4,
+            "path": "m/44'/133'/0'/0/4",
+            "address": "t1XN7c6eGuMZTusTWg8tsSm34Lwi3yvhLXv",
+            "publicKey": "02584f77e8b4ccf326589aaaaf1bcb786af01a72266528598c8526d6ce8ee7dba0",
+            "signMessage": "H4GlbZbdKkQDMLp7FbAxWcfCNdOF84qZFGZ1K+Tp/HceBtJhrwEZph+TtBQjcmH9YjwGyvDiT9SkZpzqga/Ae28="
+          }
+        ]
+      }
+    }
+  },
+  "pq": {
+    "recordedAt": "2026-12-04",
+    "source": "Post-quantum keys from the BIP-39 seed (RFC 0001, section 5.3). ERC-8499, HBKD/v1: R = HKDF-Extract(salt = \"HBKD/v1\", IKM = bip39Seed), secretSeed = HKDF-Expand(R, 0x01 || be32(index) || be16(32) || len8(keyType) || keyType, 32), SHA-512. The public key is leanSPHINCS key generation of the secret seed. Secret seeds recorded from two implementations (Python hmac/hashlib, @anywalletkit/pq-hash), public keys from two (the TypeScript key generation of @anywalletkit/pq-hash, the C core of @anywalletkit/pq-hash-react-native). The key types are drafts: these are testnet keys, and a final key type is another string with other vectors.",
+    "algorithm": "lean-sphincs",
+    "version": "lean-sphincs/v0+c4474ed",
+    "derivation": "HBKD/v1",
+    "keyTypes": {
+      "evm": "anywallet.tech/lean-sphincs/draft-0-testnet/evm",
+      "btc": "anywallet.tech/lean-sphincs/draft-0-testnet/btc",
+      "ton": "anywallet.tech/lean-sphincs/draft-0-testnet/ton",
+      "tron": "anywallet.tech/lean-sphincs/draft-0-testnet/tron",
+      "solana": "anywallet.tech/lean-sphincs/draft-0-testnet/solana",
+      "near": "anywallet.tech/lean-sphincs/draft-0-testnet/near",
+      "zcash": "anywallet.tech/lean-sphincs/draft-0-testnet/zcash"
+    },
+    "vectors": {
+      "evm": {
+        "bip39-abandon-12": {
+          "accounts": [
+            {
+              "index": 0,
+              "secretSeed": "e712ca37522c86b99bab4bbfda2851d9443c786eab25b460bde31ec45239752d",
+              "publicKey": "4edf2036350a91a424df1b77ee84708d4a55aa05156edb8aa89072aa66acd4a7"
+            },
+            {
+              "index": 1,
+              "secretSeed": "49996929cadb354fbc55108ffd01a242625645480374d136c396e2ebdf4e85b0",
+              "publicKey": "eaee6b7806fbd80eedf3562d30d574ecae0b5ed7d7b35d9ec3e1b761ec17d067"
+            },
+            {
+              "index": 2,
+              "secretSeed": "73dd3214fd92ee7b11c17a95e92750923ee4d4ec2e30b828309c8465f943e869",
+              "publicKey": "c416b51c210167c23152be94c0ab59f7854686ab0461b1d7b03b03e3cabfb258"
+            },
+            {
+              "index": 3,
+              "secretSeed": "0eaef5d802f61f60103d75f5f2493914861ff294a0a9e1fe9102eec30c1a7416",
+              "publicKey": "1512e208a798e838552adaa9beef58e352b672c424d5a894fc4e10dae39ca7a7"
+            },
+            {
+              "index": 4,
+              "secretSeed": "237f0f42440f4acad64641b17427df4cc091ce8189a894b44c9cc8444ac6f6e4",
+              "publicKey": "3a1a2911ea83d110d4e8fcd3640fd0fb56401f2c4aaeebce09113f4d4f4d92be"
+            }
+          ]
+        }
+      },
+      "btc": {
+        "bip39-abandon-12": {
+          "accounts": [
+            {
+              "index": 0,
+              "secretSeed": "641f5e08c2f4a5ab0637d7b9b958ffb7303dbcf196112537a89df56e9d95c87e",
+              "publicKey": "4315e078468c5ae2daad2a1132afed6d104053638b77871b8fba113f4aba68c7"
+            },
+            {
+              "index": 1,
+              "secretSeed": "b2626f9d2ed5e7ffcf2dbfe46d14d86f485e54128695885409cda673888b467c",
+              "publicKey": "3a34bdd7abe9101de39c90ea3a856c063eca77f78c126144e5c49d3ca6f27eef"
+            },
+            {
+              "index": 2,
+              "secretSeed": "b3cedffa8f538779f2cd7ea2bc949fac1d582eb9bc381b073db1e75ea6f7e480",
+              "publicKey": "1388ed3910f0c5eb64f086301ba449ad6eea8b53b7f3e88028884c687ef58dfa"
+            },
+            {
+              "index": 3,
+              "secretSeed": "878f698fedc696bccbfe353d7e418c08dc62681d08d50c4525f0bfcd982e3c9a",
+              "publicKey": "a66e3df22c7e0506963c0d1ec7142f6c29302aaae12510ad398c31dc7a91d1bd"
+            },
+            {
+              "index": 4,
+              "secretSeed": "61073f1fbff8a08c98d30a7a10b1f73b63b294f5c9f5b5eb803cdc507c7d3995",
+              "publicKey": "f1a66fc7780eae5908c23feea0edb4abefe91fb1a3fbcda15e9022344051256e"
+            }
+          ]
+        }
+      },
+      "ton": {
+        "bip39-abandon-12": {
+          "accounts": [
+            {
+              "index": 0,
+              "secretSeed": "bf4c61608b821ae73ce2458102d17412e48c0a137797000f02adf265e01a4c34",
+              "publicKey": "47a65c55032f832c5c26fced6efcc4f8f2989414c39acb386d1c3bdd51cbc8dd"
+            },
+            {
+              "index": 1,
+              "secretSeed": "05dc9b5efe8c335a485f33ac0c5f29d32cee405f5645416bcf90e14416e61574",
+              "publicKey": "f5bdc043d4771186060d414da17f1053a1727233597b83fd60a49b37b169e43a"
+            },
+            {
+              "index": 2,
+              "secretSeed": "ab9224b444e89a63cbc186f86a3d48defe520ceab7aa0a231f90f3364081da43",
+              "publicKey": "4d676495782ccf5912338cfd40ca6da8f476ea2cca9e88a885e3bdd9a03b02f5"
+            },
+            {
+              "index": 3,
+              "secretSeed": "a645eb64c7e56d4f7821af0270ef8fc7ede87c61c2832b2dfa7f8f9e675b0391",
+              "publicKey": "90d87dd6dd775e3a9cc00178bea07f0debae346d358fc2367f368451c0e5d1e9"
+            },
+            {
+              "index": 4,
+              "secretSeed": "2a0ad5696ec60b8faf95533292674595df5a6bedfc7f7c8b6d893d2d1960f313",
+              "publicKey": "b94d908d441e8627c76e7d4028965e1f4a08637939ff7b4ea52490b67dbb8e1f"
+            }
+          ]
+        }
+      },
+      "tron": {
+        "bip39-abandon-12": {
+          "accounts": [
+            {
+              "index": 0,
+              "secretSeed": "fc3b9d937470d9e83ec4941e4515a8431330eb3d6d06fbf23bb9fde95bd4c7f0",
+              "publicKey": "1131aae980488cca9564971bff4e75c2ccd9cb8944628d50ffe7cfa6b77f86ce"
+            },
+            {
+              "index": 1,
+              "secretSeed": "8c0af8a558c3f94a512498584beffd3b1e550c289d3ad87c1e3f428947b92743",
+              "publicKey": "ba14fef30258e7513437eb82b1501577507c07c649668e3aadf62ef587889f89"
+            },
+            {
+              "index": 2,
+              "secretSeed": "e176111da6872abc8a30a0d995dc4b886839b60658b44bb0d04053b18f4c0230",
+              "publicKey": "acbdff4b72f95bcc6879034b3a37ee1f3c20b8a15d39dbee6e36f76016b0cde3"
+            },
+            {
+              "index": 3,
+              "secretSeed": "389a1a3c836c4bf1917931563a7a54f2405c3aee7bd63010fd8ba84cbeff121b",
+              "publicKey": "a5c706bb4d759f34c74c3d7693718ca3089197967d6d8f3a0bffb22185885eb3"
+            },
+            {
+              "index": 4,
+              "secretSeed": "973510f87a0b0298186a05df3a4d8776a68d0244d2966bced29e04954d871d0d",
+              "publicKey": "424e4fc7910e22f98845b5b880e57cde07f52aa68e1c14f33da07fb454771b13"
+            }
+          ]
+        }
+      },
+      "solana": {
+        "bip39-abandon-12": {
+          "accounts": [
+            {
+              "index": 0,
+              "secretSeed": "27a105ac5f48a03727c4939cb06d241819c03ce2c1111d4e5ddab217348f7067",
+              "publicKey": "084ad662ef86506f6eb29ae5ba1d58a3ca7db8166a4ec1e9697a2146ed235864"
+            },
+            {
+              "index": 1,
+              "secretSeed": "02c9805b164bbd6cacc4edd69ca904c457df7dd7408ac6cb9f485976fd68073c",
+              "publicKey": "18373371db5e088905a84573c2b8938a14fbc30471b223914b222c099e9bfdaf"
+            },
+            {
+              "index": 2,
+              "secretSeed": "3fd2a449022640f4fc303c1e1afbfc1b1381ae9382bb0a02dc71d8f080f3d3c7",
+              "publicKey": "c8d9064552315c05e93ba2d74106920e5a8088e9ac2521a35aeefa608f8f0d42"
+            },
+            {
+              "index": 3,
+              "secretSeed": "e7a0d28b5eb77441dcbc56a172728bf5da0fe8c1d4a42ca72e0c8ce4df96a15f",
+              "publicKey": "ee2a06f3ee1741b74d519bb4621f9595dc01b4d65d5e6f8c94ad7987137a94f1"
+            },
+            {
+              "index": 4,
+              "secretSeed": "ac9976ce839d473986629671db4d93f2f166bc14cb65919f9de7375110cc1b04",
+              "publicKey": "e48dd54be0ab1db8c6fc3c01eec57b74f755d1d2d6b5f4059dc7730fc5196332"
+            }
+          ]
+        }
+      },
+      "near": {
+        "bip39-abandon-12": {
+          "accounts": [
+            {
+              "index": 0,
+              "secretSeed": "3caf45f53dbec7df59259ce2eca58445599367046a92631c64ebb8bcdad1b048",
+              "publicKey": "a18b70f82331fce14af794d9b26157c99eb5a5990604f5fa061830fe7b1d5ee7"
+            },
+            {
+              "index": 1,
+              "secretSeed": "5e768280aecb0d460d8c3ae18fcb82f8a0cc7e5b5a8544131c50f711dc16fc15",
+              "publicKey": "2ae3b11bb0f42174b4164588fc8ba6a606f22492be481eaa62c19973bb1934dc"
+            },
+            {
+              "index": 2,
+              "secretSeed": "2a3533e2d52cafa903331aa1c33e6bf8c7223c41bde210c8c0f50ff4f2148daf",
+              "publicKey": "1aebe87bd9d1a74f08ef812bb9f303637bcf81dd925a9f47e0e5702711a7e1ed"
+            },
+            {
+              "index": 3,
+              "secretSeed": "94e82920d9c6427b1c789cd3379c559b7c10b6c9a5729195333c269a7acf1743",
+              "publicKey": "065a82a1345ccf3e3d7c8dff37cef0e5197b73ac3d3c68b9580fa4d63c7de1c5"
+            },
+            {
+              "index": 4,
+              "secretSeed": "65ef4ff7cbd26a3d94f9d7073189531c5df20a5e3331dd60cf1b5017eabfb508",
+              "publicKey": "13d1b7d2450621edb7421365d03ad034c70ccb3174c871e53733e90615cc6967"
+            }
+          ]
+        }
+      },
+      "zcash": {
+        "bip39-abandon-12": {
+          "accounts": [
+            {
+              "index": 0,
+              "secretSeed": "29caf6c0b30eee40a3f8c84b2a8e9e86dd4fa2afb49de43ad1be9e29c823343d",
+              "publicKey": "1c241f9662e390e7b4eaaf40d8bff76acbc6b44b61ab2132be628a2c2c9be146"
+            },
+            {
+              "index": 1,
+              "secretSeed": "c1e8addae60cb72d935839f474272e5b5fc687f27d50a69cb31294707e3616d5",
+              "publicKey": "0bd127a0336cf237e3977531c02103f73aafb47ec4edcde5e293639aefc42f7d"
+            },
+            {
+              "index": 2,
+              "secretSeed": "41ffd2cd47afe151caa6f6652713fdda69285bc47411ad765b2e460744db72ed",
+              "publicKey": "ae6ff5b7bc36d0ea2c9fda7ef11a6ecaddd226222b2cb079de2f426eefcc814c"
+            },
+            {
+              "index": 3,
+              "secretSeed": "069b47200a304317119123d810ab6f82463a4c3e1f380b0319454a363902b5d2",
+              "publicKey": "5de006398bcb69df0f584edfe40179c8070bf648dbedc8e4313592b563564af8"
+            },
+            {
+              "index": 4,
+              "secretSeed": "a06e58a6128f8061de2725ab2efb30a1e5f815d53abf937427696aa9a8568206",
+              "publicKey": "b20f1699726bb97430a480f7debd62a159e851bb244d047f87121ed4416fd483"
+            }
+          ]
+        }
+      }
+    }
+  }
+}

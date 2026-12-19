@@ -1,0 +1,27 @@
+{
+  "name": "@anywalletkit/example-quickstart",
+  "private": true,
+  "version": "0.0.0",
+  "type": "module",
+  "description": "The docs Quickstart as running code: the site renders its #region blocks, CI runs it.",
+  "scripts": {
+    "typecheck": "tsc --noEmit",
+    "test": "vitest run",
+    "start": "node --experimental-strip-types src/main.ts"
+  },
+  "dependencies": {
+    "@anywalletkit/core": "workspace:*",
+    "@anywalletkit/kit": "workspace:*",
+    "@anywalletkit/wallet-btc": "workspace:*",
+    "@anywalletkit/wallet-evm": "workspace:*",
+    "@anywalletkit/wallet-near": "workspace:*",
+    "@anywalletkit/wallet-solana": "workspace:*",
+    "@anywalletkit/wallet-ton": "workspace:*",
+    "@anywalletkit/wallet-tron": "workspace:*"
+  },
+  "devDependencies": {
+    "@anywalletkit/conformance": "workspace:*",
+    "typescript": "^5.9.3",
+    "vitest": "^5.1.0"
+  }
+}

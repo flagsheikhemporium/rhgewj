@@ -1,0 +1,638 @@
+{
+ "date": "2026-11-12",
+ "counts": {
+  "quoting": 37,
+  "timeout": 15
+ },
+ "transitions": [
+  {
+   "id": "relay:base-eth>arb-eth",
+   "provider": "relay",
+   "from": "no-route",
+   "to": "quoting",
+   "note": "out 0.0499848 ETH",
+   "suspended": false,
+   "hint": "out 0.0499848 ETH"
+  },
+  {
+   "id": "relay:eth-usdt>base-usdc",
+   "provider": "relay",
+   "from": "no-route",
+   "to": "quoting",
+   "note": "out 99.8599 USDC",
+   "suspended": false,
+   "hint": "out 99.8599 USDC"
+  },
+  {
+   "id": "relay:linea-eth>base-eth",
+   "provider": "relay",
+   "from": "no-route",
+   "to": "quoting",
+   "note": "out 0.0499549 ETH",
+   "suspended": false,
+   "hint": "out 0.0499549 ETH"
+  },
+  {
+   "id": "om:ton-usdt>base-usdc",
+   "provider": "omniston",
+   "from": "no-route",
+   "to": "quoting",
+   "note": "out 19.9393 USDC",
+   "suspended": false,
+   "hint": "out 19.9393 USDC"
+  },
+  {
+   "id": "om:base-usdc>ton-usdt",
+   "provider": "omniston",
+   "from": "no-route",
+   "to": "quoting",
+   "note": "out 19.9741 USDT",
+   "suspended": false,
+   "hint": "out 19.9741 USDT"
+  },
+  {
+   "id": "om:eth-usdt>ton-usdt",
+   "provider": "omniston",
+   "from": "no-route",
+   "to": "quoting",
+   "note": "out 49.8920 USDT",
+   "suspended": false,
+   "hint": "out 49.8920 USDT"
+  },
+  {
+   "id": "ni:eth-usdc>base-usdc",
+   "provider": "near_intents",
+   "from": "quoting",
+   "to": "timeout",
+   "note": "__timeout",
+   "suspended": false,
+   "hint": "__timeout"
+  },
+  {
+   "id": "ni:base-usdc>arb-usdc",
+   "provider": "near_intents",
+   "from": "quoting",
+   "to": "timeout",
+   "note": "__timeout",
+   "suspended": false,
+   "hint": "__timeout"
+  },
+  {
+   "id": "ni:btc>base-usdc",
+   "provider": "near_intents",
+   "from": "quoting",
+   "to": "timeout",
+   "note": "__timeout",
+   "suspended": false,
+   "hint": "__timeout"
+  },
+  {
+   "id": "ni:sol>base-usdc",
+   "provider": "near_intents",
+   "from": "quoting",
+   "to": "timeout",
+   "note": "__timeout",
+   "suspended": false,
+   "hint": "__timeout"
+  },
+  {
+   "id": "ni:tron-usdt>base-usdc",
+   "provider": "near_intents",
+   "from": "quoting",
+   "to": "timeout",
+   "note": "__timeout",
+   "suspended": false,
+   "hint": "__timeout"
+  },
+  {
+   "id": "ni:base-usdc>plasma-usdt0",
+   "provider": "near_intents",
+   "from": "quoting",
+   "to": "timeout",
+   "note": "__timeout",
+   "suspended": false,
+   "hint": "__timeout"
+  },
+  {
+   "id": "ni:ton-usdt>base-usdc",
+   "provider": "near_intents",
+   "from": "quoting",
+   "to": "timeout",
+   "note": "__timeout",
+   "suspended": true,
+   "hint": "__timeout"
+  },
+  {
+   "id": "ni:base-usdc>op-usdc",
+   "provider": "near_intents",
+   "from": "quoting",
+   "to": "timeout",
+   "note": "__timeout",
+   "suspended": false,
+   "hint": "__timeout"
+  },
+  {
+   "id": "ni:base-usdc>polygon-usdc",
+   "provider": "near_intents",
+   "from": "quoting",
+   "to": "timeout",
+   "note": "__timeout",
+   "suspended": false,
+   "hint": "__timeout"
+  },
+  {
+   "id": "ni:base-usdc>avax-usdc",
+   "provider": "near_intents",
+   "from": "quoting",
+   "to": "timeout",
+   "note": "__timeout",
+   "suspended": false,
+   "hint": "__timeout"
+  },
+  {
+   "id": "ni:base-usdc>scroll-usdt",
+   "provider": "near_intents",
+   "from": "quoting",
+   "to": "timeout",
+   "note": "__timeout",
+   "suspended": false,
+   "hint": "__timeout"
+  },
+  {
+   "id": "ni:base-usdc>monad-usdc",
+   "provider": "near_intents",
+   "from": "quoting",
+   "to": "timeout",
+   "note": "__timeout",
+   "suspended": false,
+   "hint": "__timeout"
+  },
+  {
+   "id": "ni:base-usdc>bsc-usdt",
+   "provider": "near_intents",
+   "from": "quoting",
+   "to": "timeout",
+   "note": "__timeout",
+   "suspended": false,
+   "hint": "__timeout"
+  }
+ ],
+ "down": [
+  {
+   "id": "ni:eth-usdc>base-usdc",
+   "status": "timeout",
+   "note": "__timeout",
+   "suspended": false
+  },
+  {
+   "id": "ni:base-usdc>arb-usdc",
+   "status": "timeout",
+   "note": "__timeout",
+   "suspended": false
+  },
+  {
+   "id": "ni:btc>base-usdc",
+   "status": "timeout",
+   "note": "__timeout",
+   "suspended": false
+  },
+  {
+   "id": "ni:sol>base-usdc",
+   "status": "timeout",
+   "note": "__timeout",
+   "suspended": false
+  },
+  {
+   "id": "ni:tron-usdt>base-usdc",
+   "status": "timeout",
+   "note": "__timeout",
+   "suspended": false
+  },
+  {
+   "id": "ni:base-usdc>plasma-usdt0",
+   "status": "timeout",
+   "note": "__timeout",
+   "suspended": false
+  },
+  {
+   "id": "ni:base-usdc>ton-usdt",
+   "status": "timeout",
+   "note": "__timeout",
+   "suspended": true
+  },
+  {
+   "id": "ni:gram>ton-usdt",
+   "status": "timeout",
+   "note": "__timeout",
+   "suspended": true
+  },
+  {
+   "id": "ni:ton-usdt>base-usdc",
+   "status": "timeout",
+   "note": "__timeout",
+   "suspended": true
+  },
+  {
+   "id": "ni:base-usdc>op-usdc",
+   "status": "timeout",
+   "note": "__timeout",
+   "suspended": false
+  },
+  {
+   "id": "ni:base-usdc>polygon-usdc",
+   "status": "timeout",
+   "note": "__timeout",
+   "suspended": false
+  },
+  {
+   "id": "ni:base-usdc>avax-usdc",
+   "status": "timeout",
+   "note": "__timeout",
+   "suspended": false
+  },
+  {
+   "id": "ni:base-usdc>scroll-usdt",
+   "status": "timeout",
+   "note": "__timeout",
+   "suspended": false
+  },
+  {
+   "id": "ni:base-usdc>monad-usdc",
+   "status": "timeout",
+   "note": "__timeout",
+   "suspended": false
+  },
+  {
+   "id": "ni:base-usdc>bsc-usdt",
+   "status": "timeout",
+   "note": "__timeout",
+   "suspended": false
+  }
+ ],
+ "results": [
+  {
+   "id": "wrap:base-eth>base-weth",
+   "provider": "wrap",
+   "status": "quoting",
+   "ms": 164,
+   "note": "out 0.0500000 WETH"
+  },
+  {
+   "id": "cctp:eth-usdc>base-usdc",
+   "provider": "cctp",
+   "status": "quoting",
+   "ms": 198,
+   "note": "out 99.9890 USDC"
+  },
+  {
+   "id": "uni:base-usdc>base-eth",
+   "provider": "uniswap",
+   "status": "quoting",
+   "ms": 269,
+   "note": "out 0.0495749 ETH"
+  },
+  {
+   "id": "cctp:base-usdc>arb-usdc",
+   "provider": "cctp",
+   "status": "quoting",
+   "ms": 73,
+   "note": "out 99.9857 USDC"
+  },
+  {
+   "id": "curve:eth-usdc>eth-usdt",
+   "provider": "curve",
+   "status": "quoting",
+   "ms": 316,
+   "note": "out 100.085 USDT"
+  },
+  {
+   "id": "curve:eth-usdc>eth-crvusd",
+   "provider": "curve",
+   "status": "quoting",
+   "ms": 30,
+   "note": "out 100.174 crvUSD"
+  },
+  {
+   "id": "curve:eth-eth>eth-steth",
+   "provider": "curve",
+   "status": "quoting",
+   "ms": 29,
+   "note": "out 0.0500003 stETH"
+  },
+  {
+   "id": "curve:eth-crvusd>eth-scrvusd",
+   "provider": "curve",
+   "status": "quoting",
+   "ms": 29,
+   "note": "out 89.8372 scrvUSD"
+  },
+  {
+   "id": "wrap:elysium-hype>whype",
+   "provider": "wrap",
+   "status": "quoting",
+   "ms": 281,
+   "note": "out 1.00000 WHYPE"
+  },
+  {
+   "id": "curve:arb-usdc>arb-usdt0",
+   "provider": "curve",
+   "status": "quoting",
+   "ms": 90,
+   "note": "out 100.074 USDT0"
+  },
+  {
+   "id": "relay:arb-usdc>base-usdc",
+   "provider": "relay",
+   "status": "quoting",
+   "ms": 527,
+   "note": "out 99.9692 USDC"
+  },
+  {
+   "id": "curve:base-usdc>base-crvusd",
+   "provider": "curve",
+   "status": "quoting",
+   "ms": 49,
+   "note": "out 100.246 crvUSD"
+  },
+  {
+   "id": "relay:arb-usdc>ely-hype",
+   "provider": "relay",
+   "status": "quoting",
+   "ms": 141,
+   "note": "out 1.41121 HYPE"
+  },
+  {
+   "id": "relay:base-eth>arb-eth",
+   "provider": "relay",
+   "status": "quoting",
+   "ms": 87,
+   "note": "out 0.0499848 ETH"
+  },
+  {
+   "id": "relay:eth-usdt>base-usdc",
+   "provider": "relay",
+   "status": "quoting",
+   "ms": 120,
+   "note": "out 99.8599 USDC"
+  },
+  {
+   "id": "th:eth-usdt>avax",
+   "provider": "thorchain",
+   "status": "quoting",
+   "ms": 978,
+   "note": "out 11.9258 AVAX"
+  },
+  {
+   "id": "relay:linea-eth>base-eth",
+   "provider": "relay",
+   "status": "quoting",
+   "ms": 129,
+   "note": "out 0.0499549 ETH"
+  },
+  {
+   "id": "bal:eth-usdc>eth-eth",
+   "provider": "balancer",
+   "status": "quoting",
+   "ms": 1030,
+   "note": "out 0.0494980 ETH"
+  },
+  {
+   "id": "th:tron-usdt>eth",
+   "provider": "thorchain",
+   "status": "quoting",
+   "ms": 327,
+   "note": "out 0.0495483 ETH"
+  },
+  {
+   "id": "lifi:eth-usdc>base-usdc",
+   "provider": "lifi",
+   "status": "quoting",
+   "ms": 1460,
+   "note": "out 99.7366 USDC"
+  },
+  {
+   "id": "th:eth>btc",
+   "provider": "thorchain",
+   "status": "quoting",
+   "ms": 290,
+   "note": "out 0.00280079 BTC"
+  },
+  {
+   "id": "lifi:base-eth>arb-eth",
+   "provider": "lifi",
+   "status": "quoting",
+   "ms": 1551,
+   "note": "out 0.0498721 ETH"
+  },
+  {
+   "id": "om:ton-usdt>base-usdc",
+   "provider": "omniston",
+   "status": "quoting",
+   "ms": 3089,
+   "note": "out 19.9393 USDC"
+  },
+  {
+   "id": "lifi:polygon-usdc>base-usdc",
+   "provider": "lifi",
+   "status": "quoting",
+   "ms": 1197,
+   "note": "out 99.7500 USDC"
+  },
+  {
+   "id": "lifi:base-usdc>base-eth",
+   "provider": "lifi",
+   "status": "quoting",
+   "ms": 688,
+   "note": "out 0.0494700 ETH"
+  },
+  {
+   "id": "om:base-usdc>ton-usdt",
+   "provider": "omniston",
+   "status": "quoting",
+   "ms": 3001,
+   "note": "out 19.9741 USDT"
+  },
+  {
+   "id": "om:gram>ton-usdt",
+   "provider": "omniston",
+   "status": "quoting",
+   "ms": 3003,
+   "note": "out 22.5502 USDT"
+  },
+  {
+   "id": "lifi:base-usdc>plasma-usdt0",
+   "provider": "lifi",
+   "status": "quoting",
+   "ms": 4208,
+   "note": "out 99.8329 USDT0"
+  },
+  {
+   "id": "lifi:base-usdc>op-usdc",
+   "provider": "lifi",
+   "status": "quoting",
+   "ms": 1297,
+   "note": "out 99.7500 USDC"
+  },
+  {
+   "id": "lifi:base-usdc>worldchain-usdc",
+   "provider": "lifi",
+   "status": "quoting",
+   "ms": 1199,
+   "note": "out 99.7500 USDC"
+  },
+  {
+   "id": "om:eth-usdt>ton-usdt",
+   "provider": "omniston",
+   "status": "quoting",
+   "ms": 3002,
+   "note": "out 49.8920 USDT"
+  },
+  {
+   "id": "lifi:base-usdc>sei-usdc",
+   "provider": "lifi",
+   "status": "quoting",
+   "ms": 1268,
+   "note": "out 99.7500 USDC"
+  },
+  {
+   "id": "lifi:base-usdc>ink-usdc",
+   "provider": "lifi",
+   "status": "quoting",
+   "ms": 1030,
+   "note": "out 99.7500 USDC"
+  },
+  {
+   "id": "lifi:base-usdc>xlayer-usdt0",
+   "provider": "lifi",
+   "status": "quoting",
+   "ms": 5041,
+   "note": "out 99.7117 USDT0"
+  },
+  {
+   "id": "lifi:base-usdc>celo-usdc",
+   "provider": "lifi",
+   "status": "quoting",
+   "ms": 1931,
+   "note": "out 99.6146 USDC"
+  },
+  {
+   "id": "lifi:base-usdc>gnosis-usdc",
+   "provider": "lifi",
+   "status": "quoting",
+   "ms": 1731,
+   "note": "out 99.5006 USDC"
+  },
+  {
+   "id": "lifi:base-usdc>elysium-usdce",
+   "provider": "lifi",
+   "status": "quoting",
+   "ms": 482,
+   "note": "out 99.7217 USDC.e"
+  },
+  {
+   "id": "ni:eth-usdc>base-usdc",
+   "provider": "near_intents",
+   "status": "timeout",
+   "ms": 30017,
+   "note": "__timeout"
+  },
+  {
+   "id": "ni:base-usdc>arb-usdc",
+   "provider": "near_intents",
+   "status": "timeout",
+   "ms": 30002,
+   "note": "__timeout"
+  },
+  {
+   "id": "ni:btc>base-usdc",
+   "provider": "near_intents",
+   "status": "timeout",
+   "ms": 30001,
+   "note": "__timeout"
+  },
+  {
+   "id": "ni:sol>base-usdc",
+   "provider": "near_intents",
+   "status": "timeout",
+   "ms": 30002,
+   "note": "__timeout"
+  },
+  {
+   "id": "ni:tron-usdt>base-usdc",
+   "provider": "near_intents",
+   "status": "timeout",
+   "ms": 30001,
+   "note": "__timeout"
+  },
+  {
+   "id": "ni:base-usdc>plasma-usdt0",
+   "provider": "near_intents",
+   "status": "timeout",
+   "ms": 30001,
+   "note": "__timeout"
+  },
+  {
+   "id": "ni:base-usdc>ton-usdt",
+   "provider": "near_intents",
+   "status": "timeout",
+   "ms": 30001,
+   "note": "__timeout"
+  },
+  {
+   "id": "ni:gram>ton-usdt",
+   "provider": "near_intents",
+   "status": "timeout",
+   "ms": 30000,
+   "note": "__timeout"
+  },
+  {
+   "id": "ni:ton-usdt>base-usdc",
+   "provider": "near_intents",
+   "status": "timeout",
+   "ms": 30001,
+   "note": "__timeout"
+  },
+  {
+   "id": "ni:base-usdc>op-usdc",
+   "provider": "near_intents",
+   "status": "timeout",
+   "ms": 30000,
+   "note": "__timeout"
+  },
+  {
+   "id": "ni:base-usdc>polygon-usdc",
+   "provider": "near_intents",
+   "status": "timeout",
+   "ms": 30000,
+   "note": "__timeout"
+  },
+  {
+   "id": "ni:base-usdc>avax-usdc",
+   "provider": "near_intents",
+   "status": "timeout",
+   "ms": 30000,
+   "note": "__timeout"
+  },
+  {
+   "id": "ni:base-usdc>scroll-usdt",
+   "provider": "near_intents",
+   "status": "timeout",
+   "ms": 30000,
+   "note": "__timeout"
+  },
+  {
+   "id": "ni:base-usdc>monad-usdc",
+   "provider": "near_intents",
+   "status": "timeout",
+   "ms": 30000,
+   "note": "__timeout"
+  },
+  {
+   "id": "ni:base-usdc>bsc-usdt",
+   "provider": "near_intents",
+   "status": "timeout",
+   "ms": 30000,
+   "note": "__timeout"
+  }
+ ]
+}

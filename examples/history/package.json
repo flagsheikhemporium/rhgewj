@@ -1,0 +1,26 @@
+{
+  "name": "@anywalletkit/example-history",
+  "private": true,
+  "version": "0.0.0",
+  "type": "module",
+  "description": "The docs History guide as running code: the site renders its #region blocks, CI typechecks and tests it.",
+  "scripts": {
+    "typecheck": "tsc --noEmit",
+    "test": "vitest run"
+  },
+  "dependencies": {
+    "@anywalletkit/core": "workspace:*",
+    "@anywalletkit/kit": "workspace:*",
+    "@anywalletkit/history-evm": "workspace:*",
+    "@anywalletkit/protocol-staking-lido-evm": "workspace:*",
+    "@anywalletkit/wallet-evm": "workspace:*",
+    "@anywalletkit/wallet-solana": "workspace:*",
+    "@anywalletkit/wallet-ton": "workspace:*",
+    "@anywalletkit/wallet-tron": "workspace:*"
+  },
+  "devDependencies": {
+    "@anywalletkit/conformance": "workspace:*",
+    "typescript": "^5.9.3",
+    "vitest": "^5.1.0"
+  }
+}

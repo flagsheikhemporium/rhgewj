@@ -1,0 +1,103 @@
+{
+ "module": "@anywalletkit/protocol-staking-lido-evm",
+ "sources": {
+  "steth-ethereum": {
+   "type": "evm-proxy",
+   "target": {
+    "chainId": 1,
+    "address": "0xae7ab96520de3a18e5e111b5eaab095312d7fe84"
+   },
+   "value": "{\"admin\":null,\"beacon\":null,\"codeHash\":\"6865d8c003f1b261\",\"impl\":\"0x028271e30a695c0527a0c50ca30603fed004cdb0\",\"implCodeHash\":\"91f16b843a4cebc1\",\"implVia\":\"implementation()\"}",
+   "meta": {
+    "codeHash": "6865d8c003f1b261",
+    "impl": "0x028271e30a695c0527a0c50ca30603fed004cdb0",
+    "admin": null,
+    "beacon": null,
+    "implProbe": true,
+    "implVia": "implementation()",
+    "implCodeHash": "91f16b843a4cebc1"
+   },
+   "seenAt": "2026-12-22T13:59:02.407Z",
+   "changedAt": "2026-11-04T17:01:36.866Z"
+  },
+  "wsteth-ethereum": {
+   "type": "evm-proxy",
+   "target": {
+    "chainId": 1,
+    "address": "0x7f39c581f595b53c5cb19bd0b3f8da6c935e2ca0"
+   },
+   "value": "{\"admin\":null,\"beacon\":null,\"codeHash\":\"c361abf8e258e4f5\",\"impl\":null}",
+   "meta": {
+    "codeHash": "c361abf8e258e4f5",
+    "impl": null,
+    "admin": null,
+    "beacon": null,
+    "implProbe": true
+   },
+   "seenAt": "2026-12-22T13:59:02.397Z",
+   "changedAt": "2026-10-14T15:10:36.807Z"
+  },
+  "docs-deployed-contracts": {
+   "type": "http-text",
+   "target": {
+    "url": "https://docs.lido.fi/deployed-contracts/"
+   },
+   "value": "a78468084fddc9f312b5bd16ca40a8db2dc7bd4823ea3591e81ee822e63519a5",
+   "meta": {
+    "hash": "a78468084fddc9f3",
+    "chars": 51696
+   },
+   "seenAt": "2026-12-22T13:59:02.381Z",
+   "changedAt": "2026-12-16T17:12:56.901Z"
+  },
+  "core": {
+   "type": "github-releases",
+   "target": {
+    "repo": "lidofinance/core"
+   },
+   "value": "v4.1.0",
+   "meta": {
+    "tag": "v4.1.0",
+    "name": "v4.1.0",
+    "at": "2026-10-07",
+    "url": "https://github.com/lidofinance/core/releases/tag/v4.1.0",
+    "prerelease": false
+   },
+   "seenAt": "2026-12-22T13:59:02.646Z",
+   "changedAt": "2026-10-14T15:10:36.856Z"
+  },
+  "withdrawal-queue-ethereum": {
+   "type": "evm-proxy",
+   "target": {
+    "chainId": 1,
+    "address": "0x889edc2edab5f40e902b864ad4d7ade8e412f9b1"
+   },
+   "value": "{\"admin\":\"0x3e40d73eb977dc6a537af587d48316fee66e9c8c\",\"beacon\":null,\"codeHash\":\"002c70d891bf0865\",\"impl\":\"0xe42c659dc09109566720ea8b2de186c2be7d94d9\",\"implCodeHash\":\"2a65399f309b556a\"}",
+   "meta": {
+    "codeHash": "002c70d891bf0865",
+    "impl": "0xe42c659dc09109566720ea8b2de186c2be7d94d9",
+    "admin": "0x3e40d73eb977dc6a537af587d48316fee66e9c8c",
+    "beacon": null,
+    "implCodeHash": "2a65399f309b556a"
+   },
+   "seenAt": "2026-12-22T13:59:02.400Z",
+   "changedAt": "2026-10-14T15:10:36.893Z"
+  },
+  "lido-ethereum-sdk": {
+   "type": "github-releases",
+   "target": {
+    "repo": "lidofinance/lido-ethereum-sdk"
+   },
+   "value": "@lidofinance/lido-ethereum-sdk@4.11.0",
+   "meta": {
+    "tag": "@lidofinance/lido-ethereum-sdk@4.11.0",
+    "name": "@lidofinance/lido-ethereum-sdk@4.11.0",
+    "at": "2026-10-27",
+    "url": "https://github.com/lidofinance/lido-ethereum-sdk/releases/tag/%40lidofinance/lido-ethereum-sdk%404.11.0",
+    "prerelease": false
+   },
+   "seenAt": "2026-12-22T13:59:02.664Z",
+   "changedAt": "2026-11-04T09:36:01.034Z"
+  }
+ }
+}

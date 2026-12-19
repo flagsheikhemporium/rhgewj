@@ -1,0 +1,241 @@
+{
+ "module": "@anywalletkit/protocol-swap2-uniswapx",
+ "sources": {
+  "sdk-reactors": {
+   "type": "http-text",
+   "target": {
+    "url": "https://raw.githubusercontent.com/Uniswap/sdks/main/sdks/uniswapx-sdk/src/constants.ts"
+   },
+   "value": "0b6f9d0466c2e026f1502f5f35691eda5827c047e4746bfc7b52db9ad99a2030",
+   "meta": {
+    "hash": "0b6f9d0466c2e026",
+    "chars": 11566
+   },
+   "seenAt": "2026-12-22T13:59:50.487Z",
+   "changedAt": "2026-12-07T19:14:02.530Z"
+  },
+  "reactor-dutchv2-ethereum": {
+   "type": "evm-code",
+   "target": {
+    "chainId": 1,
+    "address": "0x00000011f84b9aa48e5f8aa8b9897600006289be"
+   },
+   "value": "9f58394227196ab7",
+   "meta": {
+    "codeHash": "9f58394227196ab7",
+    "bytes": 13220
+   },
+   "seenAt": "2026-12-22T13:59:50.440Z",
+   "changedAt": "2026-12-07T19:14:02.569Z"
+  },
+  "reactor-dutchv3-ethereum": {
+   "type": "evm-code",
+   "target": {
+    "chainId": 1,
+    "address": "0x0000000015757c461808ea25eb309638b62681cf"
+   },
+   "value": "2a127263447c0cd8",
+   "meta": {
+    "codeHash": "2a127263447c0cd8",
+    "bytes": 17206
+   },
+   "seenAt": "2026-12-22T13:59:50.447Z",
+   "changedAt": "2026-12-07T19:14:02.607Z"
+  },
+  "reactor-dutchv3-base": {
+   "type": "evm-code",
+   "target": {
+    "chainId": 8453,
+    "address": "0x000000008a8330b5d1f43a62bf4c673a49f27ba0"
+   },
+   "value": "2a127263447c0cd8",
+   "meta": {
+    "codeHash": "2a127263447c0cd8",
+    "bytes": 17206
+   },
+   "seenAt": "2026-12-22T13:59:50.470Z",
+   "changedAt": "2026-12-07T19:14:02.610Z"
+  },
+  "permit2-ethereum": {
+   "type": "evm-code",
+   "target": {
+    "chainId": 1,
+    "address": "0x000000000022d473030f116ddee9f6b43ac78ba3"
+   },
+   "value": "6edcbff6f4da0cef",
+   "meta": {
+    "codeHash": "6edcbff6f4da0cef",
+    "bytes": 9152
+   },
+   "seenAt": "2026-12-22T13:59:50.454Z",
+   "changedAt": "2026-12-07T19:14:02.627Z"
+  },
+  "permit2-base": {
+   "type": "evm-code",
+   "target": {
+    "chainId": 8453,
+    "address": "0x000000000022d473030f116ddee9f6b43ac78ba3"
+   },
+   "value": "597df4c55f25c8ef",
+   "meta": {
+    "codeHash": "597df4c55f25c8ef",
+    "bytes": 9152
+   },
+   "seenAt": "2026-12-22T13:59:50.476Z",
+   "changedAt": "2026-12-07T19:14:02.670Z"
+  },
+  "reactor-dutchv3-arbitrum": {
+   "type": "evm-code",
+   "target": {
+    "chainId": 42161,
+    "address": "0xb274d5f4b833b61b340b654d600a864fb604a87c"
+   },
+   "value": "7c6c19714e3eed82",
+   "meta": {
+    "codeHash": "7c6c19714e3eed82",
+    "bytes": 17621
+   },
+   "seenAt": "2026-12-22T13:59:50.471Z",
+   "changedAt": "2026-12-07T19:14:02.681Z"
+  },
+  "permit2-arbitrum": {
+   "type": "evm-code",
+   "target": {
+    "chainId": 42161,
+    "address": "0x000000000022d473030f116ddee9f6b43ac78ba3"
+   },
+   "value": "6f7371c60f58dcfa",
+   "meta": {
+    "codeHash": "6f7371c60f58dcfa",
+    "bytes": 9152
+   },
+   "seenAt": "2026-12-22T13:59:50.480Z",
+   "changedAt": "2026-12-07T19:14:02.732Z"
+  },
+  "permit2-bnb-chain": {
+   "type": "evm-code",
+   "target": {
+    "chainId": 56,
+    "address": "0x000000000022d473030f116ddee9f6b43ac78ba3"
+   },
+   "value": "898031e75fd78eae",
+   "meta": {
+    "codeHash": "898031e75fd78eae",
+    "bytes": 9152
+   },
+   "seenAt": "2026-12-22T13:59:50.507Z",
+   "changedAt": "2026-12-07T19:14:02.745Z"
+  },
+  "reactor-dutchv3-bnb-chain": {
+   "type": "evm-code",
+   "target": {
+    "chainId": 56,
+    "address": "0x00000000a55e50c71b70db3c8b58749cd1e18eb2"
+   },
+   "value": "2a127263447c0cd8",
+   "meta": {
+    "codeHash": "2a127263447c0cd8",
+    "bytes": 17206
+   },
+   "seenAt": "2026-12-22T13:59:50.498Z",
+   "changedAt": "2026-12-07T19:14:02.747Z"
+  },
+  "reactor-dutchv3-robinhood-chain": {
+   "type": "evm-code",
+   "target": {
+    "chainId": 4663,
+    "address": "0x000000007a1c8e570011eedf86a2a35593013cba"
+   },
+   "value": "9bbd7fe6596467d7",
+   "meta": {
+    "codeHash": "9bbd7fe6596467d7",
+    "bytes": 17206
+   },
+   "seenAt": "2026-12-22T13:59:50.518Z",
+   "changedAt": "2026-12-07T19:14:02.790Z"
+  },
+  "permit2-robinhood-chain": {
+   "type": "evm-code",
+   "target": {
+    "chainId": 4663,
+    "address": "0x000000000022d473030f116ddee9f6b43ac78ba3"
+   },
+   "value": "eb2951865e9b523d",
+   "meta": {
+    "codeHash": "eb2951865e9b523d",
+    "bytes": 9152
+   },
+   "seenAt": "2026-12-22T13:59:50.526Z",
+   "changedAt": "2026-12-07T19:14:02.818Z"
+  },
+  "api-spec": {
+   "type": "http-text",
+   "target": {
+    "url": "https://trade-api.gateway.uniswap.org/v1/api.json"
+   },
+   "value": "0c944ddcb165366ed71f0159b77f685187738f36fb8bbfd9cc86a4bdd0232465",
+   "meta": {
+    "hash": "0c944ddcb165366e",
+    "chars": 446540
+   },
+   "seenAt": "2026-12-22T13:59:51.242Z",
+   "changedAt": "2026-12-22T13:59:51.242Z"
+  },
+  "permit2-avalanche": {
+   "type": "evm-code",
+   "target": {
+    "chainId": 43114,
+    "address": "0x000000000022d473030f116ddee9f6b43ac78ba3"
+   },
+   "value": "0272097335f2fcd9",
+   "meta": {
+    "codeHash": "0272097335f2fcd9",
+    "bytes": 9152
+   },
+   "seenAt": "2026-12-22T13:59:50.536Z",
+   "changedAt": "2026-12-08T18:20:09.909Z"
+  },
+  "reactor-dutchv3-avalanche": {
+   "type": "evm-code",
+   "target": {
+    "chainId": 43114,
+    "address": "0x00000000862ccf095823fc7576fa6c7e6b7385ef"
+   },
+   "value": "2a127263447c0cd8",
+   "meta": {
+    "codeHash": "2a127263447c0cd8",
+    "bytes": 17206
+   },
+   "seenAt": "2026-12-22T13:59:50.522Z",
+   "changedAt": "2026-12-08T18:20:09.913Z"
+  },
+  "reactor-dutchv3-arc": {
+   "type": "evm-code",
+   "target": {
+    "chainId": 5042,
+    "address": "0x0000000015134054ea82ae0bb9fda66b36402c36"
+   },
+   "value": "2a127263447c0cd8",
+   "meta": {
+    "codeHash": "2a127263447c0cd8",
+    "bytes": 17206
+   },
+   "seenAt": "2026-12-22T13:59:50.544Z",
+   "changedAt": "2026-12-08T18:20:09.929Z"
+  },
+  "permit2-arc": {
+   "type": "evm-code",
+   "target": {
+    "chainId": 5042,
+    "address": "0x000000000022d473030f116ddee9f6b43ac78ba3"
+   },
+   "value": "66521f222c80d90f",
+   "meta": {
+    "codeHash": "66521f222c80d90f",
+    "bytes": 9152
+   },
+   "seenAt": "2026-12-22T13:59:50.557Z",
+   "changedAt": "2026-12-08T18:20:09.942Z"
+  }
+ }
+}

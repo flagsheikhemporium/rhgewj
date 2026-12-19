@@ -1,0 +1,50 @@
+{
+ "module": "@anywalletkit/protocol-staking-native-solana",
+ "sources": {
+  "stake-program-releases": {
+   "type": "github-releases",
+   "target": {
+    "repo": "solana-program/stake"
+   },
+   "value": "js@v0.11.1",
+   "meta": {
+    "tag": "js@v0.11.1",
+    "name": "js@v0.11.1",
+    "at": "2026-12-17",
+    "url": "https://github.com/solana-program/stake/releases/tag/js%40v0.11.1",
+    "prerelease": false
+   },
+   "seenAt": "2026-12-22T13:59:04.544Z",
+   "changedAt": "2026-12-18T12:41:41.388Z"
+  },
+  "stake-program": {
+   "type": "solana-program",
+   "target": {
+    "programId": "Stake11111111111111111111111111111111111111"
+   },
+   "value": "{\"authority\":null,\"programData\":\"6WU8Nxarf9fudRK5atWwjLY4vFaw5UrrWhL88qz7iCMJ\",\"slot\":443232000}",
+   "meta": {
+    "programData": "6WU8Nxarf9fudRK5atWwjLY4vFaw5UrrWhL88qz7iCMJ",
+    "slot": 443232000,
+    "authority": null
+   },
+   "seenAt": "2026-12-22T13:59:04.381Z",
+   "changedAt": "2026-10-25T20:21:40.819Z"
+  },
+  "docs-stake-accounts": {
+   "type": "github-file",
+   "target": {
+    "repo": "solana-foundation/solana-com",
+    "path": "apps/docs/content/docs/en/references/staking/stake-accounts.mdx",
+    "ref": "main"
+   },
+   "value": "f31839ac3f3d6a1fcedc7c32d101609abefc2417",
+   "meta": {
+    "sha": "f31839ac3f",
+    "url": "https://github.com/solana-foundation/solana-com/blob/main/apps/docs/content/docs/en/references/staking/stake-accounts.mdx"
+   },
+   "seenAt": "2026-12-22T13:59:04.416Z",
+   "changedAt": "2026-11-24T17:41:15.916Z"
+  }
+ }
+}

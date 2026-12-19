@@ -1,0 +1,105 @@
+import type { Policies, WriteIntent } from '@anywalletkit/kit'
+import { BunkerViolationError, bunkerGate, type BunkerRequest, type BunkerRule } from './judge.js'
+import type { ExposureLedger, ExposureReason } from './ledger.js'
+
+/** Options for {@link bunkerPolicies}. */
+export interface BunkerOptions {
+  /** Is the writing account in the bunker? The app decides who is (by balance, by user choice). */
+  protect: (intent: WriteIntent) => boolean | Promise<boolean>
+  /**
+   * Is `address` a sealed address of this wallet: derived from the same seed, never used on-chain
+   * and absent from the ledger? Use `nextSealedIndex` to pick one, or a vault address.
+   *
+   * Without it no address counts as sealed: every send of a protected account is an
+   * `unsealed-destination`, refused in `enforce` mode and reported in `warn` mode. An app that runs
+   * `warn` only can leave it out.
+   */
+  isSealedDestination?: (chain: string, address: string) => boolean | Promise<boolean>
+  /**
+   * Does this send move the whole balance of its asset? A partial send exposes the key and leaves
+   * the rest behind it. Without this check, `enforce` mode refuses every send of a protected account.
+   */
+  isFullSweep?: (intent: WriteIntent) => boolean | Promise<boolean>
+  /** `enforce` (default) refuses. `warn` calls {@link BunkerOptions.onWarning} and lets `inner.confirm` decide. */
+  mode?: 'enforce' | 'warn'
+  /** `warn` mode: told what `enforce` would have refused, before `inner.confirm` runs. */
+  onWarning?: (rule: BunkerRule, message: string, intent: WriteIntent) => void | Promise<void>
+  /**
+   * When the ledger cannot be saved for a write this package does not guard (an account that is not protected, or
+   * `warn` mode): `refuse` (default) signs nothing; `continue` tells {@link BunkerOptions.onLedgerError} and lets the
+   * write go on. The exposure then stays known in memory until the app restarts, and the chain scan finds a
+   * transaction later; an off-chain signature is lost to the ledger. A protected account in `enforce` mode is always
+   * refused.
+   */
+  ledgerFailure?: 'refuse' | 'continue'
+  /** `ledgerFailure: 'continue'`: told what the storage threw, before the write goes on. */
+  onLedgerError?: (error: unknown, intent: WriteIntent) => void | Promise<void>
+  /** The app's own policies. Their lists and fee caps apply unchanged; their `confirm` runs after the bunker rules. */
+  inner?: Policies
+  /** Clock, for tests. */
+  now?: () => number
+}
+
+function reasonOf(intent: WriteIntent): ExposureReason {
+  if (intent.kind === 'message') return 'message'
+  if (intent.kind === 'typedData' || (intent.method === 'signTypedData' || intent.method === 'signPermit')) return 'typed-data'
+  return 'transaction'
+}
+
+/**
+ * A kit write in the form the rules read ({@link BunkerRequest}): a message or typed-data signature, a `send`
+ * with its destinations, or `other` (an approval, a revoke) named by the kit's kind.
+ */
+export function bunkerRequestOf(intent: WriteIntent): BunkerRequest {
+  const reason = reasonOf(intent)
+  const offChain = intent.message || intent.kind === 'message' || intent.kind === 'typedData' || intent.blindHash === true || reason === 'typed-data'
+  const kind = offChain ? (reason === 'message' ? 'message' : 'typed-data') : intent.kind === 'send' ? 'send' : 'other'
+  return { kind, chain: intent.chain, from: intent.from, destinations: intent.destinations, destinationUnknown: intent.destinationUnknown, what: intent.kind }
+}
+
+/**
+ * Policies that keep protected accounts sealed, composed over the app's own.
+ *
+ * For an account in the bunker, the only write allowed is a full sweep to a sealed address of the
+ * same wallet. Everything else would reveal the public key: message and typed-data signatures,
+ * approvals, partial sends, sends to anyone else.
+ *
+ * For every account, protected or not, each confirmed write is recorded in the ledger before the
+ * kit signs it. That is how an address with nonce 0 is still known to be exposed after a login
+ * signature.
+ *
+ * It uses the `confirm` hook, which the kit calls for every write, so it needs no change in the kit.
+ */
+export function bunkerPolicies(ledger: ExposureLedger, options: BunkerOptions): Policies {
+  const inner = options.inner ?? {}
+  const mode = options.mode ?? 'enforce'
+  if (inner.confirm !== undefined && inner.confirm !== null && typeof inner.confirm !== 'function') {
+    throw new TypeError('inner.confirm must be a function.')
+  }
+  return {
+    ...inner,
+    async confirm(intent: WriteIntent): Promise<boolean> {
+      const request = bunkerRequestOf(intent)
+      const isFullSweep = options.isFullSweep
+      const gate = bunkerGate(ledger, {
+        protect: () => options.protect(intent),
+        ...(options.isSealedDestination ? { isSealedDestination: options.isSealedDestination } : {}),
+        ...(isFullSweep ? { isFullSweep: () => isFullSweep(intent) } : {}),
+        mode,
+        ...(options.ledgerFailure ? { ledgerFailure: options.ledgerFailure } : {}),
+        onLedgerError: (error) => options.onLedgerError?.(error, intent),
+        ...(options.now ? { now: options.now } : {}),
+      })
+      const { guarded, refusal } = await gate.judge(request)
+      if (refusal) {
+        if (mode === 'enforce') throw new BunkerViolationError(refusal.rule, refusal.message, request, intent)
+        await options.onWarning?.(refusal.rule, refusal.message, intent)
+      }
+      if (typeof inner.confirm === 'function' && !(await inner.confirm(intent))) return false
+      // Write-ahead: from here the kit signs. The gate records first, so a crash cannot leave a signed
+      // transaction behind a key the ledger still calls sealed.
+      await gate.record(request, guarded, reasonOf(intent))
+      return true
+    },
+  }
+}

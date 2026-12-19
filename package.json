@@ -1,0 +1,59 @@
+{
+  "name": "anywalletkit",
+  "private": true,
+  "version": "0.0.0",
+  "description": "Open multichain wallet SDK: one seed, every chain, protocol modules anyone can contribute.",
+  "license": "Apache-2.0",
+  "packageManager": "pnpm@10.30.2",
+  "engines": {
+    "node": ">=22"
+  },
+  "scripts": {
+    "build": "pnpm -r --filter './packages/**' run build",
+    "test": "pnpm -r --filter './packages/**' run test",
+    "typecheck": "pnpm -r --filter './packages/**' run typecheck",
+    "lint": "eslint packages/*/src",
+    "lint:rules": "node --test scripts/eslint/no-number-bigint.test.mjs scripts/check-node.test.mjs scripts/release-order.test.mjs",
+    "check:node": "node scripts/check-node.mjs",
+    "changeset": "changeset",
+    "release": "node scripts/publish.mjs",
+    "test:hermes": "pnpm --filter @anywalletkit/example-hermes-smoke test:hermes",
+    "registry": "node scripts/build-registry.mjs",
+    "registry:check": "node scripts/build-registry.mjs && git diff --exit-code registry/modules.json",
+    "watch": "node scripts/watch/watch.mjs",
+    "watch:baseline": "node scripts/watch/watch.mjs --baseline",
+    "vendor": "node scripts/vendor.mjs",
+    "test:examples": "pnpm --filter './examples/quickstart' --filter './examples/swap' --filter './examples/earn' --filter './examples/approvals' --filter './examples/tx-preview' --filter './examples/keyring' --filter './examples/signer' --filter './examples/history' --filter './examples/networks' --filter './examples/names' --filter './examples/extension-kit' --filter './examples/balances' --filter './examples/server' --filter './examples/pqai' -r run typecheck && pnpm --filter './examples/quickstart' --filter './examples/swap' --filter './examples/earn' --filter './examples/approvals' --filter './examples/tx-preview' --filter './examples/keyring' --filter './examples/signer' --filter './examples/history' --filter './examples/networks' --filter './examples/names' --filter './examples/extension-kit' --filter './examples/balances' --filter './examples/server' --filter './examples/pqai' -r run test",
+    "docs:build": "node scripts/check-prompts.mjs && node scripts/check-stale-docs.mjs && pnpm --filter awk-docs build",
+    "pack:check": "node scripts/check-pack.mjs",
+    "release:dry": "node scripts/publish.mjs --dry-run"
+  },
+  "devDependencies": {
+    "@changesets/cli": "^3.0.3",
+    "@types/node": "^22.20.5",
+    "esbuild": "^0.28.2",
+    "eslint": "10.14.0",
+    "fastestsmallesttextencoderdecoder": "^1.0.22",
+    "hermes-engine-cli": "^0.12.0",
+    "tsup": "^8.5.1",
+    "typescript": "^5.9.3",
+    "typescript-eslint": "8.72.1",
+    "vitest": "^5.1.0"
+  },
+  "pnpm": {
+    "overrides": {
+      "follow-redirects": "1.16.2",
+      "launch-editor@<2.14.2": "2.14.2",
+      "esbuild@<0.28.1": "0.28.2",
+      "vite@<8.3.7": "8.3.7",
+      "cross-spawn@>=7.0.0 <7.1.1": "7.1.2",
+      "react-native>ws": "7.5.14",
+      "metro>ws": "7.5.14",
+      "react-devtools-core>ws": "7.5.14",
+      "@react-native/dev-middleware>ws": "7.5.14",
+      "viem>ws": "8.23.0",
+      "@solana/rpc-subscriptions-channel-websocket>ws": "8.23.0",
+      "@ston-fi/omniston-sdk>ws": "8.23.0"
+    }
+  }
+}

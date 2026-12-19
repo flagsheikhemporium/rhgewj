@@ -1,0 +1,23 @@
+{
+  "name": "@anywalletkit/example-signer",
+  "private": true,
+  "version": "0.0.0",
+  "type": "module",
+  "description": "The docs Custom signer guide as running code: the site renders its #region blocks, CI typechecks and tests it.",
+  "scripts": {
+    "typecheck": "tsc --noEmit",
+    "test": "vitest run"
+  },
+  "dependencies": {
+    "@anywalletkit/core": "workspace:*",
+    "@anywalletkit/kit": "workspace:*",
+    "@anywalletkit/wallet-btc": "workspace:*",
+    "@anywalletkit/wallet-evm": "workspace:*",
+    "@anywalletkit/wallet-solana": "workspace:*"
+  },
+  "devDependencies": {
+    "@anywalletkit/conformance": "workspace:*",
+    "typescript": "^5.9.3",
+    "vitest": "^5.1.0"
+  }
+}

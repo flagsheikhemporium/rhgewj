@@ -1,0 +1,299 @@
+{
+ "module": "@anywalletkit/protocol-approvals-evm",
+ "sources": {
+  "permit2-op-mainnet": {
+   "type": "evm-code",
+   "target": {
+    "chainId": 10,
+    "address": "0x000000000022d473030f116ddee9f6b43ac78ba3"
+   },
+   "value": "977d1ac2e903b062",
+   "meta": {
+    "codeHash": "977d1ac2e903b062",
+    "bytes": 9152
+   },
+   "seenAt": "2026-12-22T13:58:56.046Z",
+   "changedAt": "2026-10-14T15:10:22.440Z"
+  },
+  "permit2-polygon": {
+   "type": "evm-code",
+   "target": {
+    "chainId": 137,
+    "address": "0x000000000022d473030f116ddee9f6b43ac78ba3"
+   },
+   "value": "9d00ae84c1e424cd",
+   "meta": {
+    "codeHash": "9d00ae84c1e424cd",
+    "bytes": 9152
+   },
+   "seenAt": "2026-12-22T13:58:56.054Z",
+   "changedAt": "2026-10-14T15:10:22.456Z"
+  },
+  "permit2-base": {
+   "type": "evm-code",
+   "target": {
+    "chainId": 8453,
+    "address": "0x000000000022d473030f116ddee9f6b43ac78ba3"
+   },
+   "value": "597df4c55f25c8ef",
+   "meta": {
+    "codeHash": "597df4c55f25c8ef",
+    "bytes": 9152
+   },
+   "seenAt": "2026-12-22T13:58:56.102Z",
+   "changedAt": "2026-10-14T15:10:22.457Z"
+  },
+  "permit2-arbitrum": {
+   "type": "evm-code",
+   "target": {
+    "chainId": 42161,
+    "address": "0x000000000022d473030f116ddee9f6b43ac78ba3"
+   },
+   "value": "6f7371c60f58dcfa",
+   "meta": {
+    "codeHash": "6f7371c60f58dcfa",
+    "bytes": 9152
+   },
+   "seenAt": "2026-12-22T13:58:56.057Z",
+   "changedAt": "2026-10-14T15:10:22.457Z"
+  },
+  "permit2-gnosis": {
+   "type": "evm-code",
+   "target": {
+    "chainId": 100,
+    "address": "0x000000000022d473030f116ddee9f6b43ac78ba3"
+   },
+   "value": "39cdf44a53c20f98",
+   "meta": {
+    "codeHash": "39cdf44a53c20f98",
+    "bytes": 9152
+   },
+   "seenAt": "2026-12-22T13:58:56.050Z",
+   "changedAt": "2026-10-14T15:10:22.458Z"
+  },
+  "permit2-ethereum": {
+   "type": "evm-code",
+   "target": {
+    "chainId": 1,
+    "address": "0x000000000022d473030f116ddee9f6b43ac78ba3"
+   },
+   "value": "6edcbff6f4da0cef",
+   "meta": {
+    "codeHash": "6edcbff6f4da0cef",
+    "bytes": 9152
+   },
+   "seenAt": "2026-12-22T13:58:56.049Z",
+   "changedAt": "2026-10-14T15:10:22.541Z"
+  },
+  "multicall3-op-mainnet": {
+   "type": "evm-code",
+   "target": {
+    "chainId": 10,
+    "address": "0xca11bde05977b3631167028862be2a173976ca11"
+   },
+   "value": "0fb6a9dbcc4e1709",
+   "meta": {
+    "codeHash": "0fb6a9dbcc4e1709",
+    "bytes": 3808
+   },
+   "seenAt": "2026-12-22T13:58:56.063Z",
+   "changedAt": "2026-10-14T15:10:22.543Z"
+  },
+  "multicall3-gnosis": {
+   "type": "evm-code",
+   "target": {
+    "chainId": 100,
+    "address": "0xca11bde05977b3631167028862be2a173976ca11"
+   },
+   "value": "0fb6a9dbcc4e1709",
+   "meta": {
+    "codeHash": "0fb6a9dbcc4e1709",
+    "bytes": 3808
+   },
+   "seenAt": "2026-12-22T13:58:56.077Z",
+   "changedAt": "2026-10-14T15:10:22.645Z"
+  },
+  "multicall3-base": {
+   "type": "evm-code",
+   "target": {
+    "chainId": 8453,
+    "address": "0xca11bde05977b3631167028862be2a173976ca11"
+   },
+   "value": "0fb6a9dbcc4e1709",
+   "meta": {
+    "codeHash": "0fb6a9dbcc4e1709",
+    "bytes": 3808
+   },
+   "seenAt": "2026-12-22T13:58:56.121Z",
+   "changedAt": "2026-10-14T15:10:22.655Z"
+  },
+  "multicall3-arbitrum": {
+   "type": "evm-code",
+   "target": {
+    "chainId": 42161,
+    "address": "0xca11bde05977b3631167028862be2a173976ca11"
+   },
+   "value": "0fb6a9dbcc4e1709",
+   "meta": {
+    "codeHash": "0fb6a9dbcc4e1709",
+    "bytes": 3808
+   },
+   "seenAt": "2026-12-22T13:58:56.115Z",
+   "changedAt": "2026-10-14T15:10:22.713Z"
+  },
+  "multicall3-ethereum": {
+   "type": "evm-code",
+   "target": {
+    "chainId": 1,
+    "address": "0xca11bde05977b3631167028862be2a173976ca11"
+   },
+   "value": "0fb6a9dbcc4e1709",
+   "meta": {
+    "codeHash": "0fb6a9dbcc4e1709",
+    "bytes": 3808
+   },
+   "seenAt": "2026-12-22T13:58:56.065Z",
+   "changedAt": "2026-10-14T15:10:22.715Z"
+  },
+  "multicall3-polygon": {
+   "type": "evm-code",
+   "target": {
+    "chainId": 137,
+    "address": "0xca11bde05977b3631167028862be2a173976ca11"
+   },
+   "value": "0fb6a9dbcc4e1709",
+   "meta": {
+    "codeHash": "0fb6a9dbcc4e1709",
+    "bytes": 3808
+   },
+   "seenAt": "2026-12-22T13:58:56.116Z",
+   "changedAt": "2026-10-14T15:10:22.789Z"
+  },
+  "multicall3-scroll": {
+   "type": "evm-code",
+   "target": {
+    "chainId": 534352,
+    "address": "0xca11bde05977b3631167028862be2a173976ca11"
+   },
+   "value": "0fb6a9dbcc4e1709",
+   "meta": {
+    "codeHash": "0fb6a9dbcc4e1709",
+    "bytes": 3808
+   },
+   "seenAt": "2026-12-22T13:58:56.114Z",
+   "changedAt": "2026-10-14T15:10:22.939Z"
+  },
+  "permit2-scroll": {
+   "type": "evm-code",
+   "target": {
+    "chainId": 534352,
+    "address": "0x000000000022d473030f116ddee9f6b43ac78ba3"
+   },
+   "value": "61257c37379f1399",
+   "meta": {
+    "codeHash": "61257c37379f1399",
+    "bytes": 9152
+   },
+   "seenAt": "2026-12-22T13:58:56.098Z",
+   "changedAt": "2026-10-14T15:10:23.020Z"
+  },
+  "multicall3-linea": {
+   "type": "evm-code",
+   "target": {
+    "chainId": 59144,
+    "address": "0xca11bde05977b3631167028862be2a173976ca11"
+   },
+   "value": "d57a1dc2389322df",
+   "meta": {
+    "codeHash": "d57a1dc2389322df",
+    "bytes": 3808
+   },
+   "seenAt": "2026-12-22T13:58:56.106Z",
+   "changedAt": "2026-10-14T15:10:23.205Z"
+  },
+  "multicall3": {
+   "type": "github-releases",
+   "target": {
+    "repo": "mds1/multicall3"
+   },
+   "value": "v3.1.0",
+   "meta": {
+    "tag": "v3.1.0",
+    "name": "ABIs",
+    "at": "2022-03-10",
+    "url": "https://github.com/mds1/multicall3/releases/tag/v3.1.0",
+    "prerelease": false
+   },
+   "seenAt": "2026-12-22T13:58:56.428Z",
+   "changedAt": "2026-10-14T15:10:23.264Z"
+  },
+  "docs-permit2": {
+   "type": "http-text",
+   "target": {
+    "url": "https://docs.uniswap.org/contracts/permit2/overview"
+   },
+   "value": "872bfef9311e3375c0c981bf9b4f9aa972751debc498b4401c0a9db9967feb5a",
+   "meta": {
+    "hash": "872bfef9311e3375",
+    "chars": 4603
+   },
+   "seenAt": "2026-12-22T13:58:56.553Z",
+   "changedAt": "2026-12-19T12:00:37.471Z"
+  },
+  "permit2": {
+   "type": "github-releases",
+   "target": {
+    "repo": "Uniswap/permit2"
+   },
+   "value": "0x000000000022D473030F116dDEE9F6B43aC78BA3",
+   "meta": {
+    "tag": "0x000000000022D473030F116dDEE9F6B43aC78BA3",
+    "url": "https://github.com/Uniswap/permit2/releases/tag/0x000000000022D473030F116dDEE9F6B43aC78BA3",
+    "note": "tags only"
+   },
+   "seenAt": "2026-12-22T13:58:56.550Z",
+   "changedAt": "2026-10-14T15:10:23.909Z"
+  },
+  "docs-etherscan-v2": {
+   "type": "http-text",
+   "target": {
+    "url": "https://docs.etherscan.io/etherscan-v2"
+   },
+   "value": "fca660e71ff3968079fa7df752b8b709811e315fc1a76f317ef3ad6b0d985613",
+   "meta": {
+    "hash": "fca660e71ff39680",
+    "chars": 1514
+   },
+   "seenAt": "2026-12-22T13:58:56.415Z",
+   "changedAt": "2026-11-13T14:33:23.376Z"
+  },
+  "permit2-linea": {
+   "type": "evm-code",
+   "target": {
+    "chainId": 59144,
+    "address": "0x000000000022d473030f116ddee9f6b43ac78ba3"
+   },
+   "value": "636bc147c6726ec9",
+   "meta": {
+    "codeHash": "636bc147c6726ec9",
+    "bytes": 9152
+   },
+   "seenAt": "2026-12-22T13:58:56.098Z",
+   "changedAt": "2026-10-14T15:10:24.070Z"
+  },
+  "permit2-zksync-era": {
+   "type": "evm-code",
+   "target": {
+    "chainId": 324,
+    "address": "0x0000000000225e31d15943971f47ad3022f714fa"
+   },
+   "value": "f442bbbcd776b63b",
+   "meta": {
+    "codeHash": "f442bbbcd776b63b",
+    "bytes": 50720
+   },
+   "seenAt": "2026-12-22T13:58:56.103Z",
+   "changedAt": "2026-11-04T17:01:27.429Z"
+  }
+ }
+}

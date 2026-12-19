@@ -1,0 +1,616 @@
+{
+ "_doc": "Routes canary corridors (scripts/watch/routes.mjs): one dry quote each, per provider, no signing. `amount` is in the source token's units. `suspended`: the app pauses it today (Vercel env NEAR_INTENTS_SUSPENDED_CHAINS) — the canary probes the venue anyway so we notice when it quotes again. `note` is shown in the digest.",
+ "corridors": [
+  {
+   "id": "ni:eth-usdc>base-usdc",
+   "provider": "near_intents",
+   "src": "eip155:1:USDC",
+   "dst": "eip155:8453:USDC",
+   "amount": "100"
+  },
+  {
+   "id": "ni:base-usdc>arb-usdc",
+   "provider": "near_intents",
+   "src": "eip155:8453:USDC",
+   "dst": "eip155:42161:USDC",
+   "amount": "100"
+  },
+  {
+   "id": "ni:btc>base-usdc",
+   "provider": "near_intents",
+   "src": "bitcoin:mainnet:BTC",
+   "dst": "eip155:8453:USDC",
+   "amount": "0.002"
+  },
+  {
+   "id": "ni:sol>base-usdc",
+   "provider": "near_intents",
+   "src": "solana:mainnet:SOL",
+   "dst": "eip155:8453:USDC",
+   "amount": "0.5"
+  },
+  {
+   "id": "ni:tron-usdt>base-usdc",
+   "provider": "near_intents",
+   "src": "tron:728126428:USDT",
+   "dst": "eip155:8453:USDC",
+   "amount": "150"
+  },
+  {
+   "id": "ni:base-usdc>plasma-usdt0",
+   "provider": "near_intents",
+   "src": "eip155:8453:USDC",
+   "dst": "eip155:9745:USDT0",
+   "amount": "100"
+  },
+  {
+   "id": "ni:base-usdc>ton-usdt",
+   "provider": "near_intents",
+   "src": "eip155:8453:USDC",
+   "dst": "ton:-239:USDT",
+   "amount": "100",
+   "suspended": true,
+   "note": "HOT omni-bridge, dead since 2026-10-16 — drop ton:-239 from the NEAR_INTENTS_SUSPENDED_CHAINS env when it quotes"
+  },
+  {
+   "id": "ni:gram>ton-usdt",
+   "provider": "near_intents",
+   "src": "ton:-239:GRAM",
+   "dst": "ton:-239:USDT",
+   "amount": "20",
+   "suspended": true,
+   "note": "HOT omni-bridge, same-chain TON"
+  },
+  {
+   "id": "ni:ton-usdt>base-usdc",
+   "provider": "near_intents",
+   "src": "ton:-239:USDT",
+   "dst": "eip155:8453:USDC",
+   "amount": "100",
+   "suspended": true,
+   "note": "HOT omni-bridge"
+  },
+  {
+   "id": "ni:base-usdc>op-usdc",
+   "provider": "near_intents",
+   "src": "eip155:8453:USDC",
+   "dst": "eip155:10:USDC",
+   "amount": "100",
+   "note": "HOT omni-bridge (not suspended, LI.FI covers)"
+  },
+  {
+   "id": "ni:base-usdc>polygon-usdc",
+   "provider": "near_intents",
+   "src": "eip155:8453:USDC",
+   "dst": "eip155:137:USDC",
+   "amount": "100",
+   "note": "HOT omni-bridge"
+  },
+  {
+   "id": "ni:base-usdc>avax-usdc",
+   "provider": "near_intents",
+   "src": "eip155:8453:USDC",
+   "dst": "eip155:43114:USDC",
+   "amount": "100",
+   "note": "HOT omni-bridge"
+  },
+  {
+   "id": "ni:base-usdc>scroll-usdt",
+   "provider": "near_intents",
+   "src": "eip155:8453:USDC",
+   "dst": "eip155:534352:USDT",
+   "amount": "100",
+   "note": "HOT omni-bridge"
+  },
+  {
+   "id": "ni:base-usdc>monad-usdc",
+   "provider": "near_intents",
+   "src": "eip155:8453:USDC",
+   "dst": "eip155:143:USDC",
+   "amount": "100",
+   "note": "HOT omni-bridge"
+  },
+  {
+   "id": "ni:base-usdc>bsc-usdt",
+   "provider": "near_intents",
+   "src": "eip155:8453:USDC",
+   "dst": "eip155:56:USDT",
+   "amount": "1500",
+   "note": "HOT omni-bridge; 1Click has a temporary $1,000 minimum for BNB Chain (seen 2026-10-17, still on 2026-11-04: $1,000 itself is refused after fees), so the probe asks $1,500"
+  },
+  {
+   "id": "lifi:eth-usdc>base-usdc",
+   "provider": "lifi",
+   "src": "eip155:1:USDC",
+   "dst": "eip155:8453:USDC",
+   "amount": "100"
+  },
+  {
+   "id": "lifi:base-eth>arb-eth",
+   "provider": "lifi",
+   "src": "eip155:8453:ETH",
+   "dst": "eip155:42161:ETH",
+   "amount": "0.05"
+  },
+  {
+   "id": "lifi:polygon-usdc>base-usdc",
+   "provider": "lifi",
+   "src": "eip155:137:USDC",
+   "dst": "eip155:8453:USDC",
+   "amount": "100"
+  },
+  {
+   "id": "lifi:base-usdc>base-eth",
+   "provider": "lifi",
+   "src": "eip155:8453:USDC",
+   "dst": "eip155:8453:ETH",
+   "amount": "100",
+   "note": "same-chain"
+  },
+  {
+   "id": "lifi:base-usdc>plasma-usdt0",
+   "provider": "lifi",
+   "src": "eip155:8453:USDC",
+   "dst": "eip155:9745:USDT0",
+   "amount": "100"
+  },
+  {
+   "id": "lifi:base-usdc>op-usdc",
+   "provider": "lifi",
+   "src": "eip155:8453:USDC",
+   "dst": "eip155:10:USDC",
+   "amount": "100"
+  },
+  {
+   "id": "lifi:base-usdc>worldchain-usdc",
+   "provider": "lifi",
+   "src": "eip155:8453:USDC",
+   "dst": "eip155:480:USDC",
+   "amount": "100",
+   "note": "SDK-133 thin"
+  },
+  {
+   "id": "lifi:base-usdc>sei-usdc",
+   "provider": "lifi",
+   "src": "eip155:8453:USDC",
+   "dst": "eip155:1329:USDC",
+   "amount": "100",
+   "note": "SDK-133 unreachable on Oct 16"
+  },
+  {
+   "id": "lifi:base-usdc>ink-usdc",
+   "provider": "lifi",
+   "src": "eip155:8453:USDC",
+   "dst": "eip155:57073:USDC",
+   "amount": "100",
+   "note": "SDK-133"
+  },
+  {
+   "id": "lifi:base-usdc>xlayer-usdt0",
+   "provider": "lifi",
+   "src": "eip155:8453:USDC",
+   "dst": "eip155:196:USDT0",
+   "amount": "100",
+   "note": "SDK-133 unreachable on Oct 16"
+  },
+  {
+   "id": "lifi:base-usdc>celo-usdc",
+   "provider": "lifi",
+   "src": "eip155:8453:USDC",
+   "dst": "eip155:42220:USDC",
+   "amount": "100",
+   "note": "SDK-133 unreachable on Oct 16"
+  },
+  {
+   "id": "lifi:base-usdc>gnosis-usdc",
+   "provider": "lifi",
+   "src": "eip155:8453:USDC",
+   "dst": "eip155:100:USDC",
+   "amount": "100",
+   "note": "SDK-133 first-try failures"
+  },
+  {
+   "id": "lifi:base-usdc>elysium-usdce",
+   "provider": "lifi",
+   "src": "eip155:8453:USDC",
+   "dst": "eip155:99901:USDC.e",
+   "amount": "100",
+   "note": "only way in was LI.FI Intents (Relay refused, UNBOUND_TOOLS); LI.FI Intents is refused too since protocol-swap2-lifi 0.8.0 (unpinned oracles, UNPINNED_TOOLS), so no-route is expected until they are pinned"
+  },
+  {
+   "id": "om:ton-usdt>base-usdc",
+   "provider": "omniston",
+   "src": "ton:-239:USDT",
+   "dst": "eip155:8453:USDC",
+   "amount": "20"
+  },
+  {
+   "id": "om:base-usdc>ton-usdt",
+   "provider": "omniston",
+   "src": "eip155:8453:USDC",
+   "dst": "ton:-239:USDT",
+   "amount": "20"
+  },
+  {
+   "id": "om:gram>ton-usdt",
+   "provider": "omniston",
+   "src": "ton:-239:GRAM",
+   "dst": "ton:-239:USDT",
+   "amount": "20",
+   "note": "same-chain TON"
+  },
+  {
+   "id": "om:eth-usdt>ton-usdt",
+   "provider": "omniston",
+   "src": "eip155:1:USDT",
+   "dst": "ton:-239:USDT",
+   "amount": "50"
+  },
+  {
+   "id": "th:eth-usdt>avax",
+   "provider": "thorchain",
+   "src": "eip155:1:USDT",
+   "dst": "eip155:43114:AVAX",
+   "amount": "100"
+  },
+  {
+   "id": "th:tron-usdt>eth",
+   "provider": "thorchain",
+   "src": "tron:728126428:USDT",
+   "dst": "eip155:1:ETH",
+   "amount": "100",
+   "note": "Tron deposit source (memo on-chain); BTC is not a THORChain source in our wallet"
+  },
+  {
+   "id": "th:eth>btc",
+   "provider": "thorchain",
+   "src": "eip155:1:ETH",
+   "dst": "bitcoin:mainnet:BTC",
+   "amount": "0.1"
+  },
+  {
+   "id": "cctp:eth-usdc>base-usdc",
+   "provider": "cctp",
+   "src": "eip155:1:USDC",
+   "dst": "eip155:8453:USDC",
+   "amount": "100"
+  },
+  {
+   "id": "cctp:base-usdc>arb-usdc",
+   "provider": "cctp",
+   "src": "eip155:8453:USDC",
+   "dst": "eip155:42161:USDC",
+   "amount": "100"
+  },
+  {
+   "id": "uni:base-usdc>base-eth",
+   "provider": "uniswap",
+   "src": "eip155:8453:USDC",
+   "dst": "eip155:8453:ETH",
+   "amount": "100"
+  },
+  {
+   "id": "uni4:monad-mon>monad-ausd",
+   "provider": "uniswap_v4",
+   "src": "eip155:143:MON",
+   "dst": "eip155:143:AUSD",
+   "amount": "100",
+   "note": "Uniswap v4 native input (v4 \"native-in\", maxPriceImpactBps 500): v3 alone loses ~20% here (UNISWAP-V4-RESEARCH §7.3); the hookless v4 route must keep quoting"
+  },
+  {
+   "id": "wrap:base-eth>base-weth",
+   "provider": "wrap",
+   "src": "eip155:8453:ETH",
+   "dst": "eip155:8453:WETH",
+   "amount": "0.05"
+  },
+  {
+   "id": "wrap:elysium-hype>whype",
+   "provider": "wrap",
+   "src": "eip155:99901:HYPE",
+   "dst": "eip155:99901:WHYPE",
+   "amount": "1"
+  },
+  {
+   "id": "bal:eth-usdc>eth-eth",
+   "provider": "balancer",
+   "src": "eip155:1:USDC",
+   "dst": "eip155:1:ETH",
+   "amount": "100"
+  },
+  {
+   "id": "curve:eth-usdc>eth-usdt",
+   "provider": "curve",
+   "src": "eip155:1:USDC",
+   "dst": "eip155:1:USDT",
+   "amount": "100",
+   "note": "3pool"
+  },
+  {
+   "id": "curve:eth-usdc>eth-crvusd",
+   "provider": "curve",
+   "src": "eip155:1:USDC",
+   "dst": "eip155:1:crvUSD",
+   "amount": "100",
+   "note": "crvUSD/USDC"
+  },
+  {
+   "id": "curve:eth-eth>eth-steth",
+   "provider": "curve",
+   "src": "eip155:1:ETH",
+   "dst": "eip155:1:stETH",
+   "amount": "0.05",
+   "note": "ETH/stETH (native in)"
+  },
+  {
+   "id": "curve:eth-crvusd>eth-scrvusd",
+   "provider": "curve",
+   "src": "eip155:1:crvUSD",
+   "dst": "eip155:1:scrvUSD",
+   "amount": "100",
+   "note": "router v1.2 ERC-4626 hop (swap_type 9)"
+  },
+  {
+   "id": "curve:arb-usdc>arb-usdt0",
+   "provider": "curve",
+   "src": "eip155:42161:USDC",
+   "dst": "eip155:42161:USDT0",
+   "amount": "100",
+   "note": "Strategic USD Reserves"
+  },
+  {
+   "id": "curve:base-usdc>base-crvusd",
+   "provider": "curve",
+   "src": "eip155:8453:USDC",
+   "dst": "eip155:8453:crvUSD",
+   "amount": "100",
+   "note": "4pool"
+  },
+  {
+   "id": "relay:arb-usdc>base-usdc",
+   "provider": "relay",
+   "src": "eip155:42161:USDC",
+   "dst": "eip155:8453:USDC",
+   "amount": "100",
+   "note": "ERC-20 deposit, order verified on the device"
+  },
+  {
+   "id": "relay:arb-usdc>ely-hype",
+   "provider": "relay",
+   "src": "eip155:42161:USDC",
+   "dst": "eip155:99901:HYPE",
+   "amount": "100",
+   "note": "native HYPE into Elysium, order verified on the device"
+  },
+  {
+   "id": "relay:base-eth>arb-eth",
+   "provider": "relay",
+   "src": "eip155:8453:ETH",
+   "dst": "eip155:42161:ETH",
+   "amount": "0.05",
+   "note": "native deposit"
+  },
+  {
+   "id": "relay:eth-usdt>base-usdc",
+   "provider": "relay",
+   "src": "eip155:1:USDT",
+   "dst": "eip155:8453:USDC",
+   "amount": "100",
+   "note": "token changes across chains"
+  },
+  {
+   "id": "relay:linea-eth>base-eth",
+   "provider": "relay",
+   "src": "eip155:59144:ETH",
+   "dst": "eip155:8453:ETH",
+   "amount": "0.05",
+   "note": "second depository deployment (Mantle / Linea)"
+  },
+  {
+   "id": "zeroex:base-usdc>base-eth",
+   "provider": "zeroex",
+   "src": "eip155:8453:USDC",
+   "dst": "eip155:8453:ETH",
+   "amount": "100",
+   "note": "Permit2 token sale, Settler call checked on the device (needs ZEROEX_API_KEY)"
+  },
+  {
+   "id": "zeroex:base-eth>base-usdc",
+   "provider": "zeroex",
+   "src": "eip155:8453:ETH",
+   "dst": "eip155:8453:USDC",
+   "amount": "0.03",
+   "note": "native sale: 0x names Permit2 as allowanceTarget here too (needs ZEROEX_API_KEY)"
+  },
+  {
+   "id": "zeroex:eth-usdt>eth-usdc",
+   "provider": "zeroex",
+   "src": "eip155:1:USDT",
+   "dst": "eip155:1:USDC",
+   "amount": "100",
+   "note": "Permit2 token sale on Ethereum (needs ZEROEX_API_KEY)"
+  },
+  {
+   "id": "zeroex:arb-usdc>arb-eth",
+   "provider": "zeroex",
+   "src": "eip155:42161:USDC",
+   "dst": "eip155:42161:ETH",
+   "amount": "100",
+   "note": "Permit2 token sale on Arbitrum (needs ZEROEX_API_KEY)"
+  },
+  {
+   "id": "zeroex:op-eth>op-usdc",
+   "provider": "zeroex",
+   "src": "eip155:10:ETH",
+   "dst": "eip155:10:USDC",
+   "amount": "0.03",
+   "note": "native sale on OP Mainnet (needs ZEROEX_API_KEY)"
+  },
+  {
+   "id": "zeroex:pol-usdc>pol-pol",
+   "provider": "zeroex",
+   "src": "eip155:137:USDC",
+   "dst": "eip155:137:POL",
+   "amount": "100",
+   "note": "Permit2 token sale on Polygon (needs ZEROEX_API_KEY)"
+  },
+  {
+   "id": "zeroex:avax-usdc>avax-avax",
+   "provider": "zeroex",
+   "src": "eip155:43114:USDC",
+   "dst": "eip155:43114:AVAX",
+   "amount": "100",
+   "note": "Permit2 token sale on Avalanche (needs ZEROEX_API_KEY)"
+  },
+  {
+   "id": "zeroex:bsc-usdt>bsc-bnb",
+   "provider": "zeroex",
+   "src": "eip155:56:USDT",
+   "dst": "eip155:56:BNB",
+   "amount": "100",
+   "note": "Permit2 token sale on BNB Smart Chain (needs ZEROEX_API_KEY)"
+  },
+  {
+   "id": "across:base-usdc>arb-usdc",
+   "provider": "across",
+   "src": "eip155:8453:USDC",
+   "dst": "eip155:42161:USDC",
+   "amount": "100"
+  },
+  {
+   "id": "across:arb-usdc>base-usdc",
+   "provider": "across",
+   "src": "eip155:42161:USDC",
+   "dst": "eip155:8453:USDC",
+   "amount": "100"
+  },
+  {
+   "id": "across:base-usdc>op-usdc",
+   "provider": "across",
+   "src": "eip155:8453:USDC",
+   "dst": "eip155:10:USDC",
+   "amount": "100"
+  },
+  {
+   "id": "across:base-eth>arb-eth",
+   "provider": "across",
+   "src": "eip155:8453:ETH",
+   "dst": "eip155:42161:ETH",
+   "amount": "0.05"
+  },
+  {
+   "id": "across:arb-eth>base-eth",
+   "provider": "across",
+   "src": "eip155:42161:ETH",
+   "dst": "eip155:8453:ETH",
+   "amount": "0.05"
+  },
+  {
+   "id": "across:eth-eth>base-eth",
+   "provider": "across",
+   "src": "eip155:1:ETH",
+   "dst": "eip155:8453:ETH",
+   "amount": "0.05"
+  },
+  {
+   "id": "across:op-eth>base-eth",
+   "provider": "across",
+   "src": "eip155:10:ETH",
+   "dst": "eip155:8453:ETH",
+   "amount": "0.05"
+  },
+  {
+   "id": "across:eth-usdt>arb-usdt0",
+   "provider": "across",
+   "src": "eip155:1:USDT",
+   "dst": "eip155:42161:USDT0",
+   "amount": "100",
+   "note": "V5 prices this route on another rail (~20 min); the plain deposit fills in seconds"
+  },
+  {
+   "id": "across:eth-wbtc>arb-wbtc",
+   "provider": "across",
+   "src": "eip155:1:WBTC",
+   "dst": "eip155:42161:WBTC",
+   "amount": "0.002"
+  },
+  {
+   "id": "cow:eth-usdc>eth-weth",
+   "provider": "cow",
+   "src": "eip155:1:USDC",
+   "dst": "eip155:1:WETH",
+   "amount": "100"
+  },
+  {
+   "id": "cow:base-usdc>base-weth",
+   "provider": "cow",
+   "src": "eip155:8453:USDC",
+   "dst": "eip155:8453:WETH",
+   "amount": "100"
+  },
+  {
+   "id": "cow:arb-usdc>arb-weth",
+   "provider": "cow",
+   "src": "eip155:42161:USDC",
+   "dst": "eip155:42161:WETH",
+   "amount": "100"
+  },
+  {
+   "id": "cow:base-eth>base-usdc",
+   "provider": "cow",
+   "src": "eip155:8453:ETH",
+   "dst": "eip155:8453:USDC",
+   "amount": "0.05",
+   "note": "eth-flow (native in)"
+  }
+ ],
+ "omniston": {
+  "_doc": "Mirror of AUDITED_OMNISTON_SETTLEMENT_CONTRACTS / AUDITED_OMNISTON_EVM_ORDER_PROTOCOLS in packages/protocol-swap2-omniston/src/validators/settlement.ts, for the canary; scripts/watch/watch-2026-11-12-omniston-ton.test.mjs checks that the TON entries match.",
+  "trustedSettlementContracts": {
+   "ton:-239": [
+    "EQDybO88l2lrrAmALRUqpmgEE_tuxk510F4Yd4xjbQZxC9IA"
+   ],
+   "eip155:1": [
+    "0xafCF681272AF10959736f45616eeCBC22D7095E2"
+   ],
+   "eip155:56": [
+    "0xafCF681272AF10959736f45616eeCBC22D7095E2"
+   ],
+   "eip155:137": [
+    "0x41A392062A4307a6961d48e30FF20bF6823715B8"
+   ],
+   "eip155:4663": [
+    "0xafCF681272AF10959736f45616eeCBC22D7095E2"
+   ],
+   "eip155:8453": [
+    "0xACa3E2F9b61a44892926bC6c3e104192E7D1c3cd"
+   ],
+   "eip155:42161": [
+    "0xafCF681272AF10959736f45616eeCBC22D7095E2"
+   ],
+   "eip155:43114": [
+    "0xafCF681272AF10959736f45616eeCBC22D7095E2"
+   ]
+  },
+  "trustedEvmOrderProtocols": {
+   "eip155:1": [
+    "0xb5810aCfD45D85Eaa938bF90a5857295513DA7E9"
+   ],
+   "eip155:56": [
+    "0xb5810aCfD45D85Eaa938bF90a5857295513DA7E9"
+   ],
+   "eip155:137": [
+    "0xafCF681272AF10959736f45616eeCBC22D7095E2"
+   ],
+   "eip155:8453": [
+    "0xe7405fAcDEDB2512e91F2886BDff13231343aF5E"
+   ],
+   "eip155:42161": [
+    "0xb5810aCfD45D85Eaa938bF90a5857295513DA7E9"
+   ],
+   "eip155:43114": [
+    "0xb5810aCfD45D85Eaa938bF90a5857295513DA7E9"
+   ]
+  }
+ }
+}

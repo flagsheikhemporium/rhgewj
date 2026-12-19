@@ -1,0 +1,986 @@
+{
+  "$schema": "./modules.schema.json",
+  "generatedAt": "2026-12-19",
+  "count": 42,
+  "modules": [
+    {
+      "name": "@anywalletkit/protocol-approvals-evm",
+      "type": "approvals",
+      "chains": [
+        "eip155:*"
+      ],
+      "tier": "core",
+      "maintainers": [
+        "@ultratestbro"
+      ],
+      "conformance": "0.x",
+      "repo": "https://github.com/ultratestbro/anywalletkit",
+      "path": "packages/protocol-approvals-evm",
+      "addedAt": "2026-10-04"
+    },
+    {
+      "name": "@anywalletkit/protocol-lending-aave-evm",
+      "type": "lending",
+      "chains": [
+        "eip155:1",
+        "eip155:10",
+        "eip155:56",
+        "eip155:100",
+        "eip155:137",
+        "eip155:146",
+        "eip155:324",
+        "eip155:1088",
+        "eip155:1868",
+        "eip155:5000",
+        "eip155:8453",
+        "eip155:9745",
+        "eip155:42161",
+        "eip155:42220",
+        "eip155:43114",
+        "eip155:57073",
+        "eip155:59144",
+        "eip155:534352"
+      ],
+      "tier": "core",
+      "maintainers": [
+        "@ultratestbro"
+      ],
+      "conformance": "0.x",
+      "repo": "https://github.com/ultratestbro/anywalletkit",
+      "path": "packages/protocol-lending-aave-evm",
+      "addedAt": "2026-10-10"
+    },
+    {
+      "name": "@anywalletkit/protocol-lending-curve-evm",
+      "type": "lending",
+      "chains": [
+        "eip155:1"
+      ],
+      "tier": "core",
+      "maintainers": [
+        "@ultratestbro"
+      ],
+      "conformance": "0.x",
+      "repo": "https://github.com/ultratestbro/anywalletkit",
+      "path": "packages/protocol-lending-curve-evm",
+      "addedAt": "2026-11-05"
+    },
+    {
+      "name": "@anywalletkit/protocol-lending-kamino-solana",
+      "type": "lending",
+      "chains": [
+        "solana:5eykt4UsFv8P8NJdTREpY1vzqKqZKvdp"
+      ],
+      "tier": "core",
+      "maintainers": [
+        "@ultratestbro"
+      ],
+      "conformance": "0.x",
+      "repo": "https://github.com/ultratestbro/anywalletkit",
+      "path": "packages/protocol-lending-kamino-solana",
+      "addedAt": "2026-10-13"
+    },
+    {
+      "name": "@anywalletkit/protocol-lending-lido-evm",
+      "type": "lending",
+      "chains": [
+        "eip155:1"
+      ],
+      "tier": "core",
+      "maintainers": [
+        "@ultratestbro"
+      ],
+      "conformance": "0.x",
+      "repo": "https://github.com/ultratestbro/anywalletkit",
+      "path": "packages/protocol-lending-lido-evm",
+      "addedAt": "2026-12-08"
+    },
+    {
+      "name": "@anywalletkit/protocol-lending-mellow-evm",
+      "type": "lending",
+      "chains": [
+        "eip155:1"
+      ],
+      "tier": "core",
+      "maintainers": [
+        "@ultratestbro"
+      ],
+      "conformance": "0.x",
+      "repo": "https://github.com/ultratestbro/anywalletkit",
+      "path": "packages/protocol-lending-mellow-evm",
+      "addedAt": "2026-10-04"
+    },
+    {
+      "name": "@anywalletkit/protocol-lending-morpho-evm",
+      "type": "lending",
+      "chains": [
+        "eip155:1",
+        "eip155:8453",
+        "eip155:42161",
+        "eip155:10",
+        "eip155:137",
+        "eip155:130",
+        "eip155:999",
+        "eip155:747474",
+        "eip155:143",
+        "eip155:4663",
+        "eip155:14",
+        "eip155:5042",
+        "eip155:2818"
+      ],
+      "tier": "core",
+      "maintainers": [
+        "@ultratestbro"
+      ],
+      "conformance": "0.x",
+      "repo": "https://github.com/ultratestbro/anywalletkit",
+      "path": "packages/protocol-lending-morpho-evm",
+      "addedAt": "2026-10-10"
+    },
+    {
+      "name": "@anywalletkit/names-ens",
+      "type": "names",
+      "chains": [
+        "eip155:*",
+        "bip122:000000000019d6689c085ae165831e93",
+        "solana:5eykt4UsFv8P8NJdTREpY1vzqKqZKvdp"
+      ],
+      "tier": "core",
+      "maintainers": [
+        "@ultratestbro"
+      ],
+      "conformance": "0.x",
+      "repo": "https://github.com/ultratestbro/anywalletkit",
+      "path": "packages/names-ens",
+      "addedAt": "2026-10-17"
+    },
+    {
+      "name": "@anywalletkit/protocol-prediction-trueo-evm",
+      "type": "prediction",
+      "chains": [
+        "eip155:8453"
+      ],
+      "tier": "core",
+      "maintainers": [
+        "@ultratestbro"
+      ],
+      "conformance": "0.x",
+      "repo": "https://github.com/ultratestbro/anywalletkit",
+      "path": "packages/protocol-prediction-trueo-evm",
+      "addedAt": "2026-12-08"
+    },
+    {
+      "name": "@anywalletkit/protocol-staking-lido-evm",
+      "type": "staking",
+      "chains": [
+        "eip155:1"
+      ],
+      "tier": "core",
+      "maintainers": [
+        "@ultratestbro"
+      ],
+      "conformance": "0.x",
+      "repo": "https://github.com/ultratestbro/anywalletkit",
+      "path": "packages/protocol-staking-lido-evm",
+      "addedAt": "2026-10-04"
+    },
+    {
+      "name": "@anywalletkit/protocol-staking-liquid-near",
+      "type": "staking",
+      "chains": [
+        "near:mainnet",
+        "near:testnet"
+      ],
+      "tier": "core",
+      "maintainers": [
+        "@ultratestbro"
+      ],
+      "conformance": "0.x",
+      "repo": "https://github.com/ultratestbro/anywalletkit",
+      "path": "packages/protocol-staking-liquid-near",
+      "addedAt": "2026-11-08"
+    },
+    {
+      "name": "@anywalletkit/protocol-staking-native-monad",
+      "type": "staking",
+      "chains": [
+        "eip155:143",
+        "eip155:10143"
+      ],
+      "tier": "core",
+      "maintainers": [
+        "@ultratestbro"
+      ],
+      "conformance": "0.x",
+      "repo": "https://github.com/ultratestbro/anywalletkit",
+      "path": "packages/protocol-staking-native-monad",
+      "addedAt": "2026-10-26"
+    },
+    {
+      "name": "@anywalletkit/protocol-staking-native-near",
+      "type": "staking",
+      "chains": [
+        "near:mainnet",
+        "near:testnet"
+      ],
+      "tier": "core",
+      "maintainers": [
+        "@ultratestbro"
+      ],
+      "conformance": "0.x",
+      "repo": "https://github.com/ultratestbro/anywalletkit",
+      "path": "packages/protocol-staking-native-near",
+      "addedAt": "2026-11-08"
+    },
+    {
+      "name": "@anywalletkit/protocol-staking-native-solana",
+      "type": "staking",
+      "chains": [
+        "solana:5eykt4UsFv8P8NJdTREpY1vzqKqZKvdp"
+      ],
+      "tier": "core",
+      "maintainers": [
+        "@ultratestbro"
+      ],
+      "conformance": "0.x",
+      "repo": "https://github.com/ultratestbro/anywalletkit",
+      "path": "packages/protocol-staking-native-solana",
+      "addedAt": "2026-10-26"
+    },
+    {
+      "name": "@anywalletkit/protocol-staking-spl-stake-pool-solana",
+      "type": "staking",
+      "chains": [
+        "solana:5eykt4UsFv8P8NJdTREpY1vzqKqZKvdp"
+      ],
+      "tier": "core",
+      "maintainers": [
+        "@ultratestbro"
+      ],
+      "conformance": "0.x",
+      "repo": "https://github.com/ultratestbro/anywalletkit",
+      "path": "packages/protocol-staking-spl-stake-pool-solana",
+      "addedAt": "2026-10-04"
+    },
+    {
+      "name": "@anywalletkit/protocol-staking-ssv-evm",
+      "type": "staking",
+      "chains": [
+        "eip155:1"
+      ],
+      "tier": "core",
+      "maintainers": [
+        "@ultratestbro"
+      ],
+      "conformance": "0.x",
+      "repo": "https://github.com/ultratestbro/anywalletkit",
+      "path": "packages/protocol-staking-ssv-evm",
+      "addedAt": "2026-10-04"
+    },
+    {
+      "name": "@anywalletkit/protocol-staking-tonstakers-ton",
+      "type": "staking",
+      "chains": [
+        "ton:-239"
+      ],
+      "tier": "core",
+      "maintainers": [
+        "@ultratestbro"
+      ],
+      "conformance": "0.x",
+      "repo": "https://github.com/ultratestbro/anywalletkit",
+      "path": "packages/protocol-staking-tonstakers-ton",
+      "addedAt": "2026-10-04"
+    },
+    {
+      "name": "@anywalletkit/protocol-swap2-0x",
+      "type": "swap2",
+      "chains": [
+        "eip155:1",
+        "eip155:10",
+        "eip155:56",
+        "eip155:137",
+        "eip155:143",
+        "eip155:8453",
+        "eip155:42161",
+        "eip155:43114"
+      ],
+      "tier": "core",
+      "maintainers": [
+        "@ultratestbro"
+      ],
+      "conformance": "0.x",
+      "repo": "https://github.com/ultratestbro/anywalletkit",
+      "path": "packages/protocol-swap2-0x",
+      "description": "0x Swap API v2 same-chain swaps through the Permit2 flow: the Settler is read from 0x's on-chain registry, and the Permit2 payload, target, value, recipient, buy token and minimum are checked against the request before anything is signed. Needs a 0x API key (on a backend, or supplied by the integrator).",
+      "addedAt": "2026-11-15"
+    },
+    {
+      "name": "@anywalletkit/protocol-swap2-1inch",
+      "type": "swap2",
+      "chains": [
+        "eip155:1",
+        "eip155:10",
+        "eip155:56",
+        "eip155:100",
+        "eip155:130",
+        "eip155:137",
+        "eip155:143",
+        "eip155:146",
+        "eip155:999",
+        "eip155:4663",
+        "eip155:5042",
+        "eip155:8453",
+        "eip155:42161",
+        "eip155:43114",
+        "eip155:59144"
+      ],
+      "tier": "core",
+      "maintainers": [
+        "@vladislavpakhomov03"
+      ],
+      "conformance": "0.x",
+      "repo": "https://github.com/ultratestbro/anywalletkit",
+      "path": "packages/protocol-swap2-1inch",
+      "description": "1inch same-chain swaps: Classic Swap through the pinned Aggregation Router V6 (swap() held to the request; unoswap* accepted only once every pool is proven on-chain a CREATE2 child of a pinned Uniswap V2/V3-style factory; clipperSwap and Curve refused; 1inch's fee itemized; simulated before signing) and Fusion gasless Dutch-auction orders (Limit Order Protocol v4 orders built on the device as 1inch's SDK builds them, through a pinned SimpleSettlement, held to the request before signing: receiver, minimum, no extra call). Needs a 1inch API key (on a backend, or supplied by the integrator).",
+      "addedAt": "2026-12-02"
+    },
+    {
+      "name": "@anywalletkit/protocol-swap2-across",
+      "type": "swap2",
+      "chains": [
+        "eip155:1",
+        "eip155:10",
+        "eip155:130",
+        "eip155:137",
+        "eip155:143",
+        "eip155:324",
+        "eip155:480",
+        "eip155:999",
+        "eip155:4326",
+        "eip155:4663",
+        "eip155:5042",
+        "eip155:8453",
+        "eip155:9745",
+        "eip155:42161",
+        "eip155:43114",
+        "eip155:57073",
+        "eip155:59144"
+      ],
+      "tier": "core",
+      "maintainers": [
+        "@ultratestbro"
+      ],
+      "conformance": "0.x",
+      "repo": "https://github.com/ultratestbro/anywalletkit",
+      "path": "packages/protocol-swap2-across",
+      "description": "Across Protocol with the SpokePool deposit built and verified on the device: EVM-to-EVM bridges of the same asset (USDC, USDT / USDT0, ETH / WETH, WBTC) between 17 chains. A plain deposit is encoded here from pinned SpokePools and the user's request, and every argument — depositor, recipient, tokens, amounts, destination, empty message, deadlines, a per-asset fee floor — is held to that request before signing; priced from Across API V5 against Across's relayer fee, V5's own execution steps never run; the API key stays on a server (acrossRemoteProvider in the app); status is read on chain.",
+      "addedAt": "2026-11-15"
+    },
+    {
+      "name": "@anywalletkit/protocol-swap2-balancer",
+      "type": "swap2",
+      "chains": [
+        "eip155:1",
+        "eip155:10",
+        "eip155:100",
+        "eip155:137",
+        "eip155:146",
+        "eip155:8453",
+        "eip155:9745",
+        "eip155:42161",
+        "eip155:43114"
+      ],
+      "tier": "core",
+      "maintainers": [
+        "@ultratestbro"
+      ],
+      "conformance": "0.x",
+      "repo": "https://github.com/ultratestbro/anywalletkit",
+      "path": "packages/protocol-swap2-balancer",
+      "description": "Balancer v2 same-chain swaps: SOR API suggests the path, the Vault prices it on-chain (queryBatchSwap) and enforces the minimum (batchSwap limits).",
+      "addedAt": "2026-10-13"
+    },
+    {
+      "name": "@anywalletkit/protocol-swap2-cctp",
+      "type": "swap2",
+      "chains": [
+        "eip155:*",
+        "solana:mainnet"
+      ],
+      "tier": "core",
+      "maintainers": [
+        "@ultratestbro"
+      ],
+      "conformance": "0.x",
+      "repo": "https://github.com/ultratestbro/anywalletkit",
+      "path": "packages/protocol-swap2-cctp",
+      "description": "Circle CCTP V2: native USDC burn-and-mint between EVM chains and Solana (Fast / Standard), two-phase with the user's own claim (receiveMessage / receive_message).",
+      "addedAt": "2026-10-10"
+    },
+    {
+      "name": "@anywalletkit/protocol-swap2-chainflip",
+      "type": "swap2",
+      "chains": [
+        "eip155:1",
+        "eip155:42161",
+        "tron:0x2b6653dc",
+        "solana:5eykt4UsFv8P8NJdTREpY1vzqKqZKvdp",
+        "bip122:000000000019d6689c085ae165831e93"
+      ],
+      "tier": "core",
+      "maintainers": [
+        "@ultratestbro"
+      ],
+      "conformance": "0.x",
+      "repo": "https://github.com/ultratestbro/anywalletkit",
+      "path": "packages/protocol-swap2-chainflip",
+      "description": "Chainflip vault swaps: native BTC / ETH / SOL / TRX and USDC / USDT across Ethereum, Arbitrum, Solana, Tron and Bitcoin via Chainflip's public backend (0 bps, no account). Sources: Ethereum, Arbitrum, Tron (USDT → the Vault with the swap in the note); the encoder's output is decoded and checked before signing; fill-or-kill refunds.",
+      "addedAt": "2026-10-20"
+    },
+    {
+      "name": "@anywalletkit/protocol-swap2-cow",
+      "type": "swap2",
+      "chains": [
+        "eip155:1",
+        "eip155:42161",
+        "eip155:8453"
+      ],
+      "tier": "core",
+      "maintainers": [
+        "@ultratestbro"
+      ],
+      "conformance": "0.x",
+      "repo": "https://github.com/ultratestbro/anywalletkit",
+      "path": "packages/protocol-swap2-cow",
+      "description": "CoW Protocol same-chain swaps as signed orders: EIP-712 typed orders with an EIP-2612 permit for the allowance where the token has one, native-coin sells through eth-flow, on-chain and off-chain cancellation; public orderbook, no key, no partner fee; contracts pinned, every quote rebuilt locally.",
+      "addedAt": "2026-11-10"
+    },
+    {
+      "name": "@anywalletkit/protocol-swap2-curve",
+      "type": "swap2",
+      "chains": [
+        "eip155:1",
+        "eip155:10",
+        "eip155:100",
+        "eip155:143",
+        "eip155:196",
+        "eip155:42161",
+        "eip155:8453",
+        "eip155:9745"
+      ],
+      "tier": "core",
+      "maintainers": [
+        "@ultratestbro"
+      ],
+      "conformance": "0.x",
+      "repo": "https://github.com/ultratestbro/anywalletkit",
+      "path": "packages/protocol-swap2-curve",
+      "description": "Curve same-chain swaps from the contracts only (Router NG get_dy + exchange) over a curated, pinned pool allowlist: no API, no key, no fee; router code hash, pools and coins checked on-chain.",
+      "addedAt": "2026-11-05"
+    },
+    {
+      "name": "@anywalletkit/protocol-swap2-fynd",
+      "type": "swap2",
+      "chains": [
+        "eip155:1",
+        "eip155:56",
+        "eip155:130",
+        "eip155:137",
+        "eip155:4663",
+        "eip155:5042",
+        "eip155:8453",
+        "eip155:42161",
+        "eip155:99901"
+      ],
+      "tier": "core",
+      "maintainers": [
+        "@ultratestbro"
+      ],
+      "conformance": "0.x",
+      "repo": "https://github.com/ultratestbro/anywalletkit",
+      "path": "packages/protocol-swap2-fynd",
+      "description": "Fynd same-chain swaps: Propeller Heads' solver over Tycho-indexed pools, settled through TychoRouterV3; router, method, tokens, amounts, receiver and minimum checked against the request before signing. Fynd outputs are under the Fynd License.",
+      "addedAt": "2026-10-24"
+    },
+    {
+      "name": "@anywalletkit/protocol-swap2-jupiter",
+      "type": "swap2",
+      "chains": [
+        "solana:5eykt4UsFv8P8NJdTREpY1vzqKqZKvdp"
+      ],
+      "tier": "core",
+      "maintainers": [
+        "@ultratestbro"
+      ],
+      "conformance": "0.x",
+      "repo": "https://github.com/ultratestbro/anywalletkit",
+      "path": "packages/protocol-swap2-jupiter",
+      "description": "Jupiter same-chain Solana swaps via Swap API V2 /build (Metis routing, no Jupiter fee); every instruction vetted and the swap arguments decoded before the account's serialized-transaction guard signs.",
+      "addedAt": "2026-10-23"
+    },
+    {
+      "name": "@anywalletkit/protocol-swap2-kyberswap",
+      "type": "swap2",
+      "chains": [
+        "eip155:1",
+        "eip155:10",
+        "eip155:130",
+        "eip155:137",
+        "eip155:143",
+        "eip155:146",
+        "eip155:42161",
+        "eip155:43114",
+        "eip155:4326",
+        "eip155:4663",
+        "eip155:5042",
+        "eip155:56",
+        "eip155:59144",
+        "eip155:80094",
+        "eip155:8453",
+        "eip155:9745",
+        "eip155:999",
+        "eip155:99901"
+      ],
+      "tier": "core",
+      "maintainers": [
+        "@ultratestbro"
+      ],
+      "conformance": "0.x",
+      "repo": "https://github.com/ultratestbro/anywalletkit",
+      "path": "packages/protocol-swap2-kyberswap",
+      "description": "KyberSwap Aggregator same-chain swaps: keyless public API (or the gateway with a key), settled through MetaAggregationRouterV2 only; the build's calldata decoded strictly and re-encoded byte for byte, router, executor, tokens, amounts, receiver, minimum, fee receivers and flags checked against the request, simulated before signing. No integrator fee.",
+      "addedAt": "2026-11-24"
+    },
+    {
+      "name": "@anywalletkit/protocol-swap2-layerswap",
+      "type": "swap2",
+      "chains": [
+        "eip155:1",
+        "eip155:10",
+        "eip155:56",
+        "eip155:100",
+        "eip155:130",
+        "eip155:137",
+        "eip155:143",
+        "eip155:146",
+        "eip155:169",
+        "eip155:196",
+        "eip155:204",
+        "eip155:252",
+        "eip155:324",
+        "eip155:360",
+        "eip155:480",
+        "eip155:988",
+        "eip155:999",
+        "eip155:1329",
+        "eip155:1868",
+        "eip155:2020",
+        "eip155:2741",
+        "eip155:2818",
+        "eip155:4217",
+        "eip155:4326",
+        "eip155:4663",
+        "eip155:5000",
+        "eip155:5042",
+        "eip155:8217",
+        "eip155:8453",
+        "eip155:9745",
+        "eip155:13371",
+        "eip155:42161",
+        "eip155:42220",
+        "eip155:42793",
+        "eip155:43114",
+        "eip155:48900",
+        "eip155:57073",
+        "eip155:59144",
+        "eip155:60808",
+        "eip155:80094",
+        "eip155:99901",
+        "eip155:167000",
+        "eip155:534352",
+        "eip155:747474",
+        "eip155:7777777",
+        "bitcoin:mainnet",
+        "solana:mainnet",
+        "ton:-239",
+        "tron:728126428"
+      ],
+      "tier": "core",
+      "maintainers": [
+        "@ultratestbro"
+      ],
+      "conformance": "0.x",
+      "repo": "https://github.com/ultratestbro/anywalletkit",
+      "path": "packages/protocol-swap2-layerswap",
+      "description": "Layerswap cross-chain transfers: from 45 EVM chains through the pinned Layerswap Depository (call rebuilt byte for byte, solver receiver pinned), from Solana (Layerswap’s transfer read instruction by instruction), TON and Tron (transfer with the swap’s memo) and Bitcoin (a deposit address per swap) to any chain Layerswap serves; the swap record read back and held to the request before every signature.",
+      "addedAt": "2026-12-01"
+    },
+    {
+      "name": "@anywalletkit/protocol-swap2-lifi",
+      "type": "swap2",
+      "chains": [
+        "eip155:*",
+        "solana:*"
+      ],
+      "tier": "core",
+      "maintainers": [
+        "@ultratestbro"
+      ],
+      "conformance": "0.x",
+      "repo": "https://github.com/ultratestbro/anywalletkit",
+      "path": "packages/protocol-swap2-lifi",
+      "description": "LI.FI REST cross-chain swaps and bridges (EVM calldata; Solana via guarded serialized transactions).",
+      "addedAt": "2026-10-04"
+    },
+    {
+      "name": "@anywalletkit/protocol-swap2-near-intents",
+      "type": "swap2",
+      "chains": [
+        "eip155:*",
+        "solana:*",
+        "ton:-239",
+        "tron:0x2b6653dc",
+        "bip122:000000000019d6689c085ae165831e93"
+      ],
+      "tier": "core",
+      "maintainers": [
+        "@ultratestbro"
+      ],
+      "conformance": "0.x",
+      "repo": "https://github.com/ultratestbro/anywalletkit",
+      "path": "packages/protocol-swap2-near-intents",
+      "description": "NEAR Intents (1Click) cross-chain swaps.",
+      "addedAt": "2026-10-04"
+    },
+    {
+      "name": "@anywalletkit/protocol-swap2-nordstern",
+      "type": "swap2",
+      "chains": [
+        "eip155:1",
+        "eip155:10",
+        "eip155:100",
+        "eip155:130",
+        "eip155:1329",
+        "eip155:137",
+        "eip155:14",
+        "eip155:143",
+        "eip155:146",
+        "eip155:2818",
+        "eip155:42161",
+        "eip155:42220",
+        "eip155:43114",
+        "eip155:4663",
+        "eip155:480",
+        "eip155:5000",
+        "eip155:534352",
+        "eip155:56",
+        "eip155:57073",
+        "eip155:59144",
+        "eip155:747474",
+        "eip155:80094",
+        "eip155:8453",
+        "eip155:9745",
+        "eip155:999",
+        "eip155:99901"
+      ],
+      "tier": "core",
+      "maintainers": [
+        "@ultratestbro"
+      ],
+      "conformance": "0.x",
+      "repo": "https://github.com/ultratestbro/anywalletkit",
+      "path": "packages/protocol-swap2-nordstern",
+      "description": "Nordstern (nordstern.finance) same-chain swaps: keyless API, settled through Nordstern's ownerless router only; the packed calldata header decoded and held to the request (router, selector, amount, tokens, recipient, minimum, value), the router's code hash and the executor's code read on-chain, the swap simulated before signing. No integrator fee; off until enabled.",
+      "addedAt": "2026-12-09"
+    },
+    {
+      "name": "@anywalletkit/protocol-swap2-omniston",
+      "type": "swap2",
+      "chains": [
+        "ton:-239",
+        "eip155:*"
+      ],
+      "tier": "core",
+      "maintainers": [
+        "@ultratestbro"
+      ],
+      "conformance": "0.x",
+      "repo": "https://github.com/ultratestbro/anywalletkit",
+      "path": "packages/protocol-swap2-omniston",
+      "description": "STON.fi Omniston TON swaps and TON↔EVM / EVM↔EVM stable orders.",
+      "addedAt": "2026-10-04"
+    },
+    {
+      "name": "@anywalletkit/protocol-swap2-relay",
+      "type": "swap2",
+      "chains": [
+        "eip155:1",
+        "eip155:10",
+        "eip155:56",
+        "eip155:100",
+        "eip155:130",
+        "eip155:137",
+        "eip155:143",
+        "eip155:146",
+        "eip155:196",
+        "eip155:324",
+        "eip155:480",
+        "eip155:999",
+        "eip155:2818",
+        "eip155:4326",
+        "eip155:4663",
+        "eip155:5000",
+        "eip155:5042",
+        "eip155:8453",
+        "eip155:9745",
+        "eip155:42161",
+        "eip155:42220",
+        "eip155:43114",
+        "eip155:57073",
+        "eip155:59144",
+        "eip155:80094",
+        "eip155:98866",
+        "eip155:99901",
+        "eip155:534352",
+        "eip155:747474"
+      ],
+      "tier": "core",
+      "maintainers": [
+        "@ultratestbro"
+      ],
+      "conformance": "0.x",
+      "repo": "https://github.com/ultratestbro/anywalletkit",
+      "path": "packages/protocol-swap2-relay",
+      "description": "Relay (relay.link) with the order verified on the device: exact-input bridges and cross-chain swaps between 29 EVM chains through the RelayDepository, native coin and ERC-20. The order id is recomputed from the order (EIP-712 hashStruct), the solver's signature recovered to a pinned signer, recipient / chain / token / minimum / refunds held to the request, and the deposit and its exact approval are built here for the pinned depository — a wrong API or proxy answer is refused by name, never signed.",
+      "addedAt": "2026-11-10"
+    },
+    {
+      "name": "@anywalletkit/protocol-swap2-router",
+      "type": "swap2",
+      "chains": [
+        "eip155:*",
+        "solana:*",
+        "ton:-239",
+        "tron:0x2b6653dc",
+        "bip122:000000000019d6689c085ae165831e93"
+      ],
+      "tier": "core",
+      "maintainers": [
+        "@ultratestbro"
+      ],
+      "conformance": "0.x",
+      "repo": "https://github.com/ultratestbro/anywalletkit",
+      "path": "packages/protocol-swap2-router",
+      "description": "Optional aggregator: auctions the swap2 providers you install and pass in, executes the winner. Chains = union of our provider modules.",
+      "addedAt": "2026-10-04"
+    },
+    {
+      "name": "@anywalletkit/protocol-swap2-stargate",
+      "type": "swap2",
+      "chains": [
+        "eip155:1",
+        "eip155:10",
+        "eip155:14",
+        "eip155:56",
+        "eip155:130",
+        "eip155:137",
+        "eip155:146",
+        "eip155:1329",
+        "eip155:5000",
+        "eip155:8453",
+        "eip155:9745",
+        "eip155:42161",
+        "eip155:43114",
+        "eip155:98866",
+        "eip155:534352"
+      ],
+      "tier": "core",
+      "maintainers": [
+        "@ultratestbro"
+      ],
+      "conformance": "0.x",
+      "repo": "https://github.com/ultratestbro/anywalletkit",
+      "path": "packages/protocol-swap2-stargate",
+      "description": "Direct Stargate V2 Taxi between 15 EVM chains: pinned pools, client-rebuilt sendToken, finalized payout proofs and reviewed paid recovery; opt-in Ethereum compose swap. Scroll new transfers end 2026-12-08 UTC.",
+      "addedAt": "2026-11-16"
+    },
+    {
+      "name": "@anywalletkit/protocol-swap2-symbiosis",
+      "type": "swap2",
+      "chains": [
+        "eip155:1",
+        "eip155:10",
+        "eip155:137",
+        "eip155:42161",
+        "eip155:43114",
+        "eip155:56",
+        "eip155:8453",
+        "ton:-239",
+        "tron:728126428"
+      ],
+      "tier": "core",
+      "maintainers": [
+        "@ultratestbro"
+      ],
+      "conformance": "0.x",
+      "repo": "https://github.com/ultratestbro/anywalletkit",
+      "path": "packages/protocol-swap2-symbiosis",
+      "description": "Symbiosis — any-to-any cross-chain swaps between seven EVM chains, Tron and TON through Symbiosis' public API: one call to the pinned MetaRouterGateway (or one jetton transfer to the pinned TON portal), decoded and bound to the request on the device; every reported fee in the quote, limits enforced locally.",
+      "addedAt": "2026-11-10"
+    },
+    {
+      "name": "@anywalletkit/protocol-swap2-thorchain",
+      "type": "swap2",
+      "chains": [
+        "eip155:1",
+        "eip155:43114",
+        "eip155:56",
+        "bip122:000000000019d6689c085ae165831e93",
+        "tron:0x2b6653dc"
+      ],
+      "tier": "core",
+      "maintainers": [
+        "@ultratestbro"
+      ],
+      "conformance": "0.x",
+      "repo": "https://github.com/ultratestbro/anywalletkit",
+      "path": "packages/protocol-swap2-thorchain",
+      "description": "THORChain native cross-chain swaps.",
+      "addedAt": "2026-10-04"
+    },
+    {
+      "name": "@anywalletkit/protocol-swap2-uniswap",
+      "type": "swap2",
+      "chains": [
+        "eip155:1",
+        "eip155:10",
+        "eip155:130",
+        "eip155:137",
+        "eip155:143",
+        "eip155:196",
+        "eip155:324",
+        "eip155:42161",
+        "eip155:42220",
+        "eip155:43114",
+        "eip155:4326",
+        "eip155:4663",
+        "eip155:480",
+        "eip155:5042",
+        "eip155:56",
+        "eip155:57073",
+        "eip155:59144",
+        "eip155:8453",
+        "eip155:99901"
+      ],
+      "tier": "core",
+      "maintainers": [
+        "@ultratestbro"
+      ],
+      "conformance": "0.x",
+      "repo": "https://github.com/ultratestbro/anywalletkit",
+      "path": "packages/protocol-swap2-uniswap",
+      "description": "Uniswap v3 + v4 same-chain swaps from the contracts only (QuoterV2 + SwapRouter02; v4, opt-in, on pinned hookless pools through Universal Router 2.1.2 — native input directly, token input through Uniswap's SwapProxy): no API key, no frontend, addresses verified on-chain.",
+      "addedAt": "2026-10-12"
+    },
+    {
+      "name": "@anywalletkit/protocol-swap2-uniswapx",
+      "type": "swap2",
+      "chains": [
+        "eip155:1",
+        "eip155:56",
+        "eip155:4663",
+        "eip155:5042",
+        "eip155:8453",
+        "eip155:42161",
+        "eip155:43114"
+      ],
+      "tier": "core",
+      "maintainers": [
+        "@vladislavpakhomov03"
+      ],
+      "conformance": "0.x",
+      "repo": "https://github.com/ultratestbro/anywalletkit",
+      "path": "packages/protocol-swap2-uniswapx",
+      "description": "UniswapX same-chain gasless orders through the Uniswap Trading API: Dutch V2 (Ethereum) and Dutch V3 (Base, Arbitrum, BNB Chain, Robinhood Chain, Avalanche, Arc). The API's encoded order is decoded on the device and held to the request before the swapper signs one Permit2 witness transfer: a pinned reactor and cosigner, exactly the input (no gas adjustment or decay above it), one output of the requested token to the recipient, a floor at or above the minimum, a near deadline. Needs a Trading API key (on a backend, or supplied by the integrator).",
+      "addedAt": "2026-12-03"
+    },
+    {
+      "name": "@anywalletkit/protocol-swap2-usdt0",
+      "type": "swap2",
+      "chains": [
+        "eip155:1",
+        "eip155:10",
+        "eip155:130",
+        "eip155:137",
+        "eip155:1329",
+        "eip155:14",
+        "eip155:143",
+        "eip155:196",
+        "eip155:2818",
+        "eip155:42161",
+        "eip155:4326",
+        "eip155:5000",
+        "eip155:57073",
+        "eip155:80094",
+        "eip155:9745",
+        "eip155:999",
+        "eip155:42220",
+        "tron:728126428",
+        "ton:-239"
+      ],
+      "tier": "core",
+      "maintainers": [
+        "@ultratestbro"
+      ],
+      "conformance": "0.x",
+      "repo": "https://github.com/ultratestbro/anywalletkit",
+      "path": "packages/protocol-swap2-usdt0",
+      "description": "USDT0 — the LayerZero OFT for USDT: USDT / USDT0 between 16 EVM chains in one source transaction (quoteOFT + quoteSend + send on the OFT, fee as msg.value), status from LayerZero Scan, lzReceive retry as the claim; the only direct USDT path into HyperEVM. USDT from Ethereum / Arbitrum / Celo into TON, and into Tron as an opt-in (meshDestinations), through the USDT0 Legacy Mesh (destinations only), 0.03 % mesh fee.",
+      "addedAt": "2026-10-20"
+    },
+    {
+      "name": "@anywalletkit/protocol-swap2-wrap",
+      "type": "swap2",
+      "chains": [
+        "eip155:1",
+        "eip155:10",
+        "eip155:100",
+        "eip155:130",
+        "eip155:1329",
+        "eip155:137",
+        "eip155:14",
+        "eip155:143",
+        "eip155:146",
+        "eip155:196",
+        "eip155:2818",
+        "eip155:324",
+        "eip155:42161",
+        "eip155:43114",
+        "eip155:4326",
+        "eip155:480",
+        "eip155:5000",
+        "eip155:534352",
+        "eip155:56",
+        "eip155:57073",
+        "eip155:59144",
+        "eip155:747474",
+        "eip155:80094",
+        "eip155:8453",
+        "eip155:9745",
+        "eip155:98866",
+        "eip155:999",
+        "eip155:99901"
+      ],
+      "tier": "core",
+      "maintainers": [
+        "@ultratestbro"
+      ],
+      "conformance": "0.x",
+      "repo": "https://github.com/ultratestbro/anywalletkit",
+      "path": "packages/protocol-swap2-wrap",
+      "description": "Native ↔ wrapped native (WETH9 deposit/withdraw) as a same-chain swap2 venue on every EVM chain with a pinned wrapped native; 1:1, no approval, tokens verified on-chain.",
+      "addedAt": "2026-10-12"
+    }
+  ]
+}

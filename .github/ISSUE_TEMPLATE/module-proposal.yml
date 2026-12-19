@@ -1,0 +1,83 @@
+name: Module proposal
+description: Apply to build a module for Any Wallet Kit. Contributions are by application for now.
+title: "Module: "
+labels: [module-proposal]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Module contributions will open to everyone later. For now they come in by application: tell us what you want
+        to build, and once we say yes you build it in your own repository and npm scope and list it in the registry, or,
+        for a core module we agree on, in a fork of this repository following the brief we post here
+        ([CONTRIBUTING.md](https://github.com/ultratestbro/anywalletkit/blob/main/CONTRIBUTING.md)).
+        This issue is public: leave out anything you can't share yet.
+  - type: input
+    id: protocol
+    attributes:
+      label: Protocol
+      description: The protocol, chain or service the module talks to.
+      placeholder: e.g. Pendle, Starknet, Lido on Base
+    validations: { required: true }
+  - type: dropdown
+    id: type
+    attributes:
+      label: Module type
+      options: [swap (same chain), bridge / cross-chain swap, lending, staking / earn, prediction market, approvals, names, chain (wallet), other]
+    validations: { required: true }
+  - type: input
+    id: chains
+    attributes:
+      label: Chains
+      placeholder: e.g. Ethereum, Base, Arbitrum
+    validations: { required: true }
+  - type: textarea
+    id: what
+    attributes:
+      label: What it does for a wallet
+      description: The operations (quote, swap, deposit, withdraw, claim…) and who would use them.
+    validations: { required: true }
+  - type: textarea
+    id: sources
+    attributes:
+      label: Official sources
+      description: The protocol's own docs, API and contract addresses the module will use (links). Modules are built on the protocol's official API and contracts.
+    validations: { required: true }
+  - type: textarea
+    id: security
+    attributes:
+      label: Audits and risks
+      description: Audits of the protocol's contracts, admin keys or upgradability, anything a wallet should warn about.
+  - type: textarea
+    id: you
+    attributes:
+      label: About you
+      description: You or your team, and modules, SDKs or protocols you have built before (links).
+    validations: { required: true }
+  - type: dropdown
+    id: home
+    attributes:
+      label: Where should it live
+      options:
+        - My own repository and npm scope (Community module in the registry)
+        - This repository, as a core module (by agreement)
+        - Not sure yet
+    validations: { required: true }
+  - type: input
+    id: npm
+    attributes:
+      label: npm scope
+      description: For a module in your own repository. A core module is published as @anywalletkit.
+      placeholder: "@your-scope"
+  - type: checkboxes
+    id: commitments
+    attributes:
+      label: Commitments
+      options:
+        - label: It is built on the protocol's official API and contracts, under Apache-2.0 (or MIT in my own repository).
+          required: true
+        - label: I sign off every commit (Developer Certificate of Origin, `git commit -s`).
+          required: true
+        - label: I will be named as its maintainer and keep it working when the protocol changes.
+          required: true
+        - label: It passes `@anywalletkit/conformance` before I ask for a review.
+          required: true

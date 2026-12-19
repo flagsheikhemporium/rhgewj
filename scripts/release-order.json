@@ -1,0 +1,4 @@
+{
+  "about": "Versions publish.mjs holds back until another version of the same package is on npm (scripts/release-order.mjs). Drop a rule once both versions are out.",
+  "rules": []
+}

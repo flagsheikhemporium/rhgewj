@@ -1,0 +1,25 @@
+{
+  "module": "@anywalletkit/protocol-staking-native-solana",
+  "sources": [
+    {
+      "id": "stake-program",
+      "type": "solana-program",
+      "programId": "Stake11111111111111111111111111111111111111",
+      "label": "Stake program · Solana"
+    },
+    {
+      "id": "stake-program-releases",
+      "type": "github-releases",
+      "repo": "solana-program/stake",
+      "label": "Stake program releases (Core BPF)"
+    },
+    {
+      "id": "docs-stake-accounts",
+      "type": "github-file",
+      "repo": "solana-foundation/solana-com",
+      "path": "apps/docs/content/docs/en/references/staking/stake-accounts.mdx",
+      "ref": "main",
+      "label": "Solana docs · stake accounts (source)"
+    }
+  ]
+}

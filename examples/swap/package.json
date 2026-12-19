@@ -1,0 +1,33 @@
+{
+  "name": "@anywalletkit/example-swap",
+  "private": true,
+  "version": "0.0.0",
+  "type": "module",
+  "description": "The docs Swaps & bridges guide as running code: the site renders its #region blocks, CI typechecks and tests it.",
+  "scripts": {
+    "typecheck": "tsc --noEmit",
+    "test": "vitest run"
+  },
+  "dependencies": {
+    "@anywalletkit/core": "workspace:*",
+    "@anywalletkit/kit": "workspace:*",
+    "@anywalletkit/protocol-swap2-cctp": "workspace:*",
+    "@anywalletkit/protocol-swap2-chainflip": "workspace:*",
+    "@anywalletkit/protocol-swap2-core": "workspace:*",
+    "@anywalletkit/protocol-swap2-jupiter": "workspace:*",
+    "@anywalletkit/protocol-swap2-lifi": "workspace:*",
+    "@anywalletkit/protocol-swap2-near-intents": "workspace:*",
+    "@anywalletkit/protocol-swap2-router": "workspace:*",
+    "@anywalletkit/protocol-swap2-thorchain": "workspace:*",
+    "@anywalletkit/protocol-swap2-uniswap": "workspace:*",
+    "@anywalletkit/protocol-swap2-usdt0": "workspace:*",
+    "@anywalletkit/protocol-swap2-wrap": "workspace:*",
+    "@anywalletkit/wallet-evm": "workspace:*",
+    "@anywalletkit/protocol-swap2-stargate": "workspace:*"
+  },
+  "devDependencies": {
+    "@anywalletkit/conformance": "workspace:*",
+    "typescript": "^5.9.3",
+    "vitest": "^5.1.0"
+  }
+}
