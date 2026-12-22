@@ -418,7 +418,7 @@ importers:
         version: 2.4.0
       '@ton/core':
         specifier: ^0.63.1
-        version: 0.63.1(@ton/crypto@3.3.0)
+        version: 0.63.1(@ton/crypto@4.0.0)
       buffer:
         specifier: ^6.0.3
         version: 6.0.3
@@ -973,8 +973,8 @@ importers:
         specifier: workspace:*
         version: link:../wallet-zcash
       '@ton/crypto':
-        specifier: ^3.3.0
-        version: 3.3.0
+        specifier: ^4.0.0
+        version: 4.0.0
       viem:
         specifier: ^2.57.16
         version: 2.57.16(typescript@5.9.3)(zod@4.6.7)
@@ -1465,10 +1465,10 @@ importers:
     dependencies:
       '@ton/core':
         specifier: ^0.63.1
-        version: 0.63.1(@ton/crypto@3.3.0)
+        version: 0.63.1(@ton/crypto@4.0.0)
       '@ton/ton':
         specifier: ^16.2.4
-        version: 16.3.0(@ton/core@0.63.1(@ton/crypto@3.3.0))(@ton/crypto@3.3.0)
+        version: 16.3.0(@ton/core@0.63.1(@ton/crypto@4.0.0))(@ton/crypto@4.0.0)
       buffer:
         specifier: ^6.0.3
         version: 6.0.3
@@ -1962,10 +1962,10 @@ importers:
         version: 0.8.12
       '@ton/core':
         specifier: ^0.63.1
-        version: 0.63.1(@ton/crypto@3.3.0)
+        version: 0.63.1(@ton/crypto@4.0.0)
       '@ton/crypto':
-        specifier: ^3.3.0
-        version: 3.3.0
+        specifier: ^4.0.0
+        version: 4.0.0
       buffer:
         specifier: ^6.0.3
         version: 6.0.3
@@ -2105,7 +2105,7 @@ importers:
         version: link:../wallet-tron
       '@ton/core':
         specifier: ^0.63.1
-        version: 0.63.1(@ton/crypto@3.3.0)
+        version: 0.63.1(@ton/crypto@4.0.0)
       '@types/node':
         specifier: ^22
         version: 22.20.5
@@ -2499,10 +2499,10 @@ importers:
         version: 2.4.0
       '@ton/core':
         specifier: ^0.63.1
-        version: 0.63.1(@ton/crypto@3.3.0)
+        version: 0.63.1(@ton/crypto@4.0.0)
       '@ton/crypto':
-        specifier: ^3.3.0
-        version: 3.3.0
+        specifier: ^4.0.0
+        version: 4.0.0
       buffer:
         specifier: ^6.0.3
         version: 6.0.3
@@ -2518,7 +2518,7 @@ importers:
         version: link:../protocol-swap2-omniston
       '@ton/ton':
         specifier: ^16.3.0
-        version: 16.3.0(@ton/core@0.63.1(@ton/crypto@3.3.0))(@ton/crypto@3.3.0)
+        version: 16.3.0(@ton/core@0.63.1(@ton/crypto@4.0.0))(@ton/crypto@4.0.0)
       vitest:
         specifier: ^5.1.0
         version: 5.1.0(@types/node@24.19.2)(vite@8.3.7(@types/node@24.19.2)(esbuild@0.28.2)(terser@5.51.2)(yaml@2.9.1))
@@ -2574,7 +2574,7 @@ importers:
     dependencies:
       '@ton/core':
         specifier: ^0.63.1
-        version: 0.63.1(@ton/crypto@3.3.0)
+        version: 0.63.1(@ton/crypto@4.0.0)
     devDependencies:
       '@anywalletkit/core':
         specifier: workspace:*
@@ -3686,6 +3686,10 @@ packages:
     resolution: {integrity: sha512-X5XaVWZIBCT7HHZGm5I7ZQXDwLG+bGXuSrMQAW+7Zvl87h1kmc1ZB1VSRJcpUfoUrGQp4Fkoxm5kZ+Ms+aW+eA==}
     engines: {node: '>= 20.19.0'}
 
+  '@noble/post-quantum@0.7.1':
+    resolution: {integrity: sha512-+P9981IiAnVh+rmcubozzVwrEy3XsN/tMhTnvsjV9VDaYpOnNCqWqKo2FLWxbu92YHfjGIlE5XnW175UK+ln+Q==}
+    engines: {node: '>= 20.19.0'}
+
   '@oslojs/encoding@1.1.0':
     resolution: {integrity: sha512-70wQhgYmndg4GCPxPPxPGevRKqTIJ2Nh4OkiMWmDAVYsTQ+Ta7Sq+rPevXyXGdzr30/qZBnyOalCszoMxlyldQ==}
 
@@ -4657,8 +4661,8 @@ packages:
   '@ton/crypto-primitives@2.1.0':
     resolution: {integrity: sha512-PQesoyPgqyI6vzYtCXw4/ZzevePc4VGcJtFwf08v10OevVJHVfW238KBdpj1kEDQkxWLeuNHEpTECNFKnP6tow==}
 
-  '@ton/crypto@3.3.0':
-    resolution: {integrity: sha512-/A6CYGgA/H36OZ9BbTaGerKtzWp50rg67ZCH2oIjV1NcrBaCK9Z343M+CxedvM7Haf3f/Ee9EhxyeTp0GKMUpA==}
+  '@ton/crypto@4.0.0':
+    resolution: {integrity: sha512-E5XUEyQoqmklatDLow8R4i9sIlbZuLbwP+rMlENAvl8wGYLthVO9kzWpehtT+pacE7dUVURNYB06gNqfo+urig==}
 
   '@ton/ton@16.3.0':
     resolution: {integrity: sha512-iafYCLYVD2+ZrqbnJA7CvuZ13hUVQSmmOAxx8Ozo2pgl0HHjj004hdoHzrdE0XCHdj7AOZB3zcZaHBVJxQOh9Q==}
@@ -4842,8 +4846,8 @@ packages:
     engines: {node: '>=0.4.0'}
     hasBin: true
 
-  acorn@8.19.0:
-    resolution: {integrity: sha512-oJlA3XiRm7Cyk6qFD2Jn8ak9B7jSy0qy00ADO3+8dpT0LSjFihQYv4C02LFCSYJV3Q37xYwwRy5m+IpIiUzqWw==}
+  acorn@8.19.2:
+    resolution: {integrity: sha512-UlXz1bm+5jr58+6wbIbp2doUeFW8j+aQzLQjdP5o3jymYJ4GzQcYgqEKrMXG+4GSaQ3UB6pF6TmtxQwLmLq6gA==}
     engines: {node: '>=0.4.0'}
     hasBin: true
 
@@ -8452,6 +8456,13 @@ snapshots:
 
   '@noble/hashes@2.4.0': {}
 
+  '@noble/post-quantum@0.7.1':
+    dependencies:
+      '@noble/ciphers': 2.4.0
+      '@noble/curves': 2.4.0
+      '@noble/hashes': 2.4.0
+    optional: true
+
   '@oslojs/encoding@1.1.0': {}
 
   '@oxc-project/types@0.154.0': {}
@@ -9412,24 +9423,26 @@ snapshots:
       - bufferutil
       - utf-8-validate
 
-  '@ton/core@0.63.1(@ton/crypto@3.3.0)':
+  '@ton/core@0.63.1(@ton/crypto@4.0.0)':
     dependencies:
-      '@ton/crypto': 3.3.0
+      '@ton/crypto': 4.0.0
 
   '@ton/crypto-primitives@2.1.0':
     dependencies:
       jssha: 3.2.0
 
-  '@ton/crypto@3.3.0':
+  '@ton/crypto@4.0.0':
     dependencies:
       '@ton/crypto-primitives': 2.1.0
       jssha: 3.2.0
       tweetnacl: 1.0.3
+    optionalDependencies:
+      '@noble/post-quantum': 0.7.1
 
-  '@ton/ton@16.3.0(@ton/core@0.63.1(@ton/crypto@3.3.0))(@ton/crypto@3.3.0)':
+  '@ton/ton@16.3.0(@ton/core@0.63.1(@ton/crypto@4.0.0))(@ton/crypto@4.0.0)':
     dependencies:
-      '@ton/core': 0.63.1(@ton/crypto@3.3.0)
-      '@ton/crypto': 3.3.0
+      '@ton/core': 0.63.1(@ton/crypto@4.0.0)
+      '@ton/crypto': 4.0.0
       axios: 1.20.0
       dataloader: 2.2.3
       zod: 3.25.76
@@ -9646,7 +9659,7 @@ snapshots:
 
   acorn@8.18.0: {}
 
-  acorn@8.19.0: {}
+  acorn@8.19.2: {}
 
   agent-base@6.0.2:
     dependencies:
@@ -12199,7 +12212,7 @@ snapshots:
   terser@5.51.2:
     dependencies:
       '@jridgewell/source-map': 0.3.11
-      acorn: 8.19.0
+      acorn: 8.19.2
       commander: 2.20.3
       source-map-support: 0.5.21
 
